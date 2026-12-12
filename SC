@@ -1064,8 +1064,6 @@ http://mg.cttv.vip/637444975
 #EXTINF:-1 group-title="「央卫」", 四海钓鱼
 http://175.24.134.198:1234/637444975
 #EXTINF:-1 group-title="「央卫」", 武术世界
-http://dassby.qqff.top:99/live/武术世界/index.m3u8
-#EXTINF:-1 group-title="「央卫」", 武术世界
 http://2280.eu.org:1234/958475359
 #EXTINF:-1 group-title="「央卫」", 武术世界
 http://my1nas.dpdns.org:1234/958475359
@@ -1073,8 +1071,8 @@ http://my1nas.dpdns.org:1234/958475359
 http://mg.cttv.vip/958475359
 #EXTINF:-1 group-title="「央卫」", 武术世界
 http://175.24.134.198:1234/958475359
-#EXTINF:-1 group-title="「央卫」", 快乐垂钓
-http://dassby.qqff.top:99/live/快乐垂钓/index.m3u8
+#EXTINF:-1 group-title="「央卫」", 武术世界
+http://dassby.qqff.top:99/live/武术世界/index.m3u8
 #EXTINF:-1 group-title="「央卫」", 快乐垂钓
 http://2280.eu.org:1234/961930263
 #EXTINF:-1 group-title="「央卫」", 快乐垂钓
@@ -1083,8 +1081,8 @@ http://my1nas.dpdns.org:1234/961930263
 http://mg.cttv.vip/961930263
 #EXTINF:-1 group-title="「央卫」", 快乐垂钓
 http://175.24.134.198:1234/961930263
-#EXTINF:-1 group-title="「央卫」", 书画频道
-http://dassby.qqff.top:99/live/书画/index.m3u8
+#EXTINF:-1 group-title="「央卫」", 快乐垂钓
+http://dassby.qqff.top:99/live/快乐垂钓/index.m3u8
 #EXTINF:-1 group-title="「央卫」", 书画频道
 http://2280.eu.org:1234/968663920
 #EXTINF:-1 group-title="「央卫」", 书画频道
@@ -1093,8 +1091,8 @@ http://my1nas.dpdns.org:1234/968663920
 http://mg.cttv.vip/968663920
 #EXTINF:-1 group-title="「央卫」", 书画频道
 http://175.24.134.198:1234/968663920
-#EXTINF:-1 group-title="「央卫」", 环球旅游
-http://dassby.qqff.top:99/live/环球旅游/index.m3u8
+#EXTINF:-1 group-title="「央卫」", 书画频道
+http://dassby.qqff.top:99/live/书画/index.m3u8
 #EXTINF:-1 group-title="「央卫」", 环球旅游
 http://2280.eu.org:1234/958475356
 #EXTINF:-1 group-title="「央卫」", 环球旅游
@@ -1103,8 +1101,10 @@ http://my1nas.dpdns.org:1234/958475356
 http://mg.cttv.vip/958475356
 #EXTINF:-1 group-title="「央卫」", 环球旅游
 http://175.24.134.198:1234/958475356
+#EXTINF:-1 group-title="「央卫」", 环球旅游
+http://dassby.qqff.top:99/live/环球旅游/index.m3u8
 #EXTINF:-1 group-title="「央卫」", 梨园频道
-http://dassby.qqff.top:99/live/梨园/index.m3u8
+http://120.238.88.141:9901/tsfile/live/1105_1.m3u8
 #EXTINF:-1 group-title="「央卫」", 梨园频道
 http://2280.eu.org:1234/961930369
 #EXTINF:-1 group-title="「央卫」", 梨园频道
@@ -1113,23 +1113,50 @@ http://my1nas.dpdns.org:1234/961930369
 http://mg.cttv.vip/961930369
 #EXTINF:-1 group-title="「央卫」", 梨园频道
 http://175.24.134.198:1234/961930369
+#EXTINF:-1 group-title="「央卫」", 梨园频道
+http://dassby.qqff.top:99/live/梨园/index.m3u8
+#EXTINF:-1 group-title="「央卫」", 岭南戏曲
+http://120.198.84.146:9901/tsfile/live/1004_1.m3u8
+#EXTINF:-1 group-title="「央卫」", 第一剧场
+http://landedong.weixiaofu.cn:10087/udp/239.76.254.49:9000
+#EXTINF:-1 group-title="「央卫」", 第一剧场
+http://www.yyf1991.top:9999/rtp/233.18.204.184:5140
 #EXTINF:-1 group-title="「央卫」", 第一剧场
 http://dassby.qqff.top:99/live/第一剧场/index.m3u8
 #EXTINF:-1 group-title="「央卫」", 怀旧剧场
+http://landedong.weixiaofu.cn:10087/udp/239.76.254.53:9000
+#EXTINF:-1 group-title="「央卫」", 怀旧剧场
+http://www.yyf1991.top:9999/rtp/233.18.204.182:5140
+#EXTINF:-1 group-title="「央卫」", 怀旧剧场
 http://dassby.qqff.top:99/live/怀旧剧场/index.m3u8
+#EXTINF:-1 group-title="「央卫」", 风云剧场
+http://landedong.weixiaofu.cn:10087/udp/239.76.254.50:9000
+#EXTINF:-1 group-title="「央卫」", 风云剧场
+http://www.yyf1991.top:9999/rtp/233.18.204.183:5140
 #EXTINF:-1 group-title="「央卫」", 风云剧场
 http://dassby.qqff.top:99/live/风云剧场/index.m3u8
 #EXTINF:-1 group-title="「央卫」", 风云音乐
+http://landedong.weixiaofu.cn:10087/udp/239.76.254.51:9000
+#EXTINF:-1 group-title="「央卫」", 风云音乐
+http://www.yyf1991.top:9999/rtp/233.18.204.185:5140
+#EXTINF:-1 group-title="「央卫」", 风云音乐
 http://dassby.qqff.top:99/live/风云音乐/index.m3u8
 #EXTINF:-1 group-title="「央卫」", 女性时尚
+http://landedong.weixiaofu.cn:10087/udp/239.76.254.55:9000
+#EXTINF:-1 group-title="「央卫」", 女性时尚
+http://www.yyf1991.top:9999/rtp/233.18.204.180:5140
+#EXTINF:-1 group-title="「央卫」", 女性时尚
 http://dassby.qqff.top:99/live/女性时尚/index.m3u8
+#EXTINF:-1 group-title="「央卫」", 兵器科技
+http://landedong.weixiaofu.cn:10087/udp/239.76.254.59:9000
+#EXTINF:-1 group-title="「央卫」", 兵器科技
+http://www.yyf1991.top:9999/rtp/233.18.204.178:5140
+#EXTINF:-1 group-title="「央卫」", 世界地理
+http://landedong.weixiaofu.cn:10087/udp/239.76.254.57:9000
+#EXTINF:-1 group-title="「央卫」", 世界地理
+http://www.yyf1991.top:9999/rtp/233.18.204.179:5140
 #EXTINF:-1 group-title="「央卫」", 世界地理
 http://dassby.qqff.top:99/live/世界地理/index.m3u8
-#EXTINF:-1 group-title="「央卫」", 发现之旅
-http://dassby.qqff.top:99/live/发现之旅/index.m3u8
-#EXTINF:-1 group-title="「央卫」", 游戏风云
-http://dassby.qqff.top:99/live/游戏风云/index.m3u8
-
 
 #EXTINF:-1 group-title="「央卫」", 嘉佳卡通
 https://a8.061899.xyz/mg/jjkt
@@ -1576,9 +1603,23 @@ http://ottrrs.hl.chinamobile.com/PLTV/88888888/224/3221226124/index.m3u8
 #EXTINF:-1 group-title="「体育」", 睛彩青少
 http://ottrrs.hl.chinamobile.com/PLTV/88888888/224/3221226508/index.m3u8
 #EXTINF:-1 group-title="「体育」", 风云足球
+http://landedong.weixiaofu.cn:10087/udp/239.76.254.52:9000
+#EXTINF:-1 group-title="「体育」", 风云足球
+http://www.yyf1991.top:9999/rtp/233.18.204.176:5140
+#EXTINF:-1 group-title="「体育」", 风云足球
+http://120.198.84.146:9901/tsfile/live/1086_1.m3u8
+#EXTINF:-1 group-title="「体育」", 风云足球
 http://dassby.qqff.top:99/live/风云足球/index.m3u8
 #EXTINF:-1 group-title="「体育」", 高尔夫网球
+http://landedong.weixiaofu.cn:10087/udp/239.76.254.62:9000
+#EXTINF:-1 group-title="「体育」", 高尔夫网球
+http://www.yyf1991.top:9999/rtp/233.18.204.181:5140
+#EXTINF:-1 group-title="「体育」", 高尔夫网球
 http://dassby.qqff.top:99/live/高尔夫网球/index.m3u8
+#EXTINF:-1 group-title="「体育」", 央视台球
+http://landedong.weixiaofu.cn:10087/udp/239.76.254.58:9000
+#EXTINF:-1 group-title="「体育」", 央视台球
+http://www.yyf1991.top:9999/rtp/233.18.204.177:5140
 #EXTINF:-1 group-title="「体育」", 央视台球
 http://dassby.qqff.top:99/live/央视台球/index.m3u8
 #EXTINF:-1 group-title="「体育」",篮球专场
