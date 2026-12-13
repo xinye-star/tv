@@ -30,13 +30,13 @@ http://cfss.cc/cdn/yy/1354689861.flv#https://live.metshop.top/yy/1354689861
 #EXTINF:-1 tvg-logo="https://mobilelivephoto.bs2dl.yy.com/group16/M00/9d688570fb504637ad822cc46dcfbbc2.jpg?imageview/4/0/w/400/h/500/q/80" group-title="「娱乐」", 鹊刀门
 http://cfss.cc/cdn/yy/10392315.flv#https://live.metshop.top/yy/10392315
 #EXTINF:-1 tvg-logo="https://mobilelivephoto.bs2dl.yy.com/group16/M00/f444be7f5d1d43d399588a9cf4c27aa5.jpg?imageview/4/0/w/400/h/500/q/80" group-title="「娱乐」", 武林外传
-http://cfss.cc/cdn/yy/1355652820.flv
-#EXTINF:-1 tvg-logo="http://emyfs.bs2cdn.yy.com/individuationCover/1aviwPI17pE7aIRE58huov.jpg?imageview/4/0/w/400/h/500/q/80" group-title="「娱乐」", 武林外传
-http://cfss.cc/cdn/yy/1355344777.flv
+https://lvbdcdncmn.inter.71edge.com/tslive/l1/c52_lb_553_300_t10/I67sb6wvoWaxfjPEdSuB8xyBShFln4Poub7LGIzPt5oGLcKaLXD21aR_t20nEIxJFmaf_i6EYQ77gA-gLJ3xOTtq6K7hpgCREwLfbuNMXruJdFta9-ai9bYk4cTMbhQgRh9SCkE3yt46X4E0qOVADDdga3TMRSLnFscFYr-_s4Sd2sgykmnFa4-hdgX9599FiW_RX5VYGH9B1jyj748_CAu4VgqqTDwxUx8w556tCWY7mlb1r84RWuip72e4H8-HkUuBUoFeD4aw9m1HOUfgwx7ixDqJUFOmq9F-LeKLTZ2Ap6fobRuaUiaSqHsCWvuy9XWe5KWBiZv6bUJ8oAuqkA/1a6758d872929c8d41a7629db52a831f7/c52_lb_553_300_t10.m3u8?key=0baa5db205ac0d29618a2e8d7964b7e4e&dis_t=1752408084&uuid=6f1d53dc-6873a014-459&qdpv=3&qd_bid=1&qd_sft=0&pv=0.1&cpt=0
 #EXTINF:-1 tvg-logo="https://live.yang-1989.eu.org/icons/yy" group-title="「娱乐」", 武林外传
 http://cfss.cc/cdn/yy/1394000563.flv
 #EXTINF:-1 tvg-logo="https://mobilelivephoto.bs2dl.yy.com/group16/M00/f444be7f5d1d43d399588a9cf4c27aa5.jpg?imageview/4/0/w/400/h/500/q/80" group-title="「娱乐」", 武林外传
-https://lvbdcdncmn.inter.71edge.com/tslive/l1/c52_lb_553_300_t10/I67sb6wvoWaxfjPEdSuB8xyBShFln4Poub7LGIzPt5oGLcKaLXD21aR_t20nEIxJFmaf_i6EYQ77gA-gLJ3xOTtq6K7hpgCREwLfbuNMXruJdFta9-ai9bYk4cTMbhQgRh9SCkE3yt46X4E0qOVADDdga3TMRSLnFscFYr-_s4Sd2sgykmnFa4-hdgX9599FiW_RX5VYGH9B1jyj748_CAu4VgqqTDwxUx8w556tCWY7mlb1r84RWuip72e4H8-HkUuBUoFeD4aw9m1HOUfgwx7ixDqJUFOmq9F-LeKLTZ2Ap6fobRuaUiaSqHsCWvuy9XWe5KWBiZv6bUJ8oAuqkA/1a6758d872929c8d41a7629db52a831f7/c52_lb_553_300_t10.m3u8?key=0baa5db205ac0d29618a2e8d7964b7e4e&dis_t=1752408084&uuid=6f1d53dc-6873a014-459&qdpv=3&qd_bid=1&qd_sft=0&pv=0.1&cpt=0
+http://cfss.cc/cdn/yy/1355652820.flv
+#EXTINF:-1 tvg-logo="http://emyfs.bs2cdn.yy.com/individuationCover/1aviwPI17pE7aIRE58huov.jpg?imageview/4/0/w/400/h/500/q/80" group-title="「娱乐」", 武林外传
+http://cfss.cc/cdn/yy/1355344777.flv
 #EXTINF:-1 tvg-logo="https://live.yang-1989.eu.org/icons/huya" group-title="「娱乐」", 爱情公寓
 https://live.metshop.top/huya/11336726
 #EXTINF:-1 tvg-logo="https://live.yang-1989.eu.org/icons/douyu" group-title="「娱乐」", 爱情公寓
@@ -75,12 +75,12 @@ http://cfss.cc/cdn/yy/1352227227.flv
 https://live.metshop.top/yy/1382851582
 #EXTINF:-1 tvg-logo="http://emyfs.bs2cdn.yy.com/offlineIndividuationCover/2ry42aGnzFEIIRPHFRmnfA.jpg?imageview/4/0/w/400/h/500/q/80" group-title="「娱乐」", 二号交通站
 https://live.metshop.top/yy/1382735582
+#EXTINF:-1 tvg-logo="https://mobilelivephoto.bs2dl.yy.com/group16/M00/a712a00278814e80a3f20e8638655d74.jpg?imageview/4/0/w/400/h/500/q/80" group-title="「娱乐」", 亮剑
+http://cfss.cc/cdn/yy/1355052097.flv
 #EXTINF:-1 tvg-logo="https://mobilelivephoto.bs2dl.yy.com/group16/M00/0ebd4bf90e504b16aea843ac79cb7738.jpg?imageview/4/0/w/400/h/500/q/80" group-title="「娱乐」", 亮剑
 http://cfss.cc/cdn/yy/1356043643.flv
 #EXTINF:-1 tvg-logo="https://mobilelivephoto.bs2dl.yy.com/group16/M00/46cc76b73bb24e86beb41c25754fc4b1.jpg?imageview/4/0/w/400/h/500/q/80" group-title="「娱乐」", 亮剑
 http://cfss.cc/cdn/yy/1382658790.flv
-#EXTINF:-1 tvg-logo="https://mobilelivephoto.bs2dl.yy.com/group16/M00/a712a00278814e80a3f20e8638655d74.jpg?imageview/4/0/w/400/h/500/q/80" group-title="「娱乐」", 亮剑
-http://cfss.cc/cdn/yy/1355052097.flv
 #EXTINF:-1 tvg-logo="https://live.yang-1989.eu.org/icons/huya" group-title="「娱乐」", 渗透
 https://live.metshop.top/huya/30080244
 #EXTINF:-1 tvg-logo="http://emyfs.bs2cdn.yy.com/anchorCover/65e5a0d4979d5e295d777a25.jpg?imageview/4/0/w/400/h/500/q/80" group-title="「娱乐」", 风筝
@@ -93,10 +93,10 @@ https://live.metshop.top/huya/30080225
 https://live.metshop.top/huya/21059620
 #EXTINF:-1 tvg-logo="http://emyfs.bs2cdn.yy.com/MDUzNGI1M2ItOGMxMC00YTFhLTgzMjAtYjMzZGQyOWFjYmVm.jpg?imageview/4/0/w/400/h/500/q/80" group-title="「娱乐」", 叛逆者
 https://live.metshop.top/yy/1382736868
-#EXTINF:-1 tvg-logo="http://zonemin.bs2dl.yy.com/group16/M00/001a56ac5f954e92926505c86500f5e4.jpg?imageview/4/0/w/400/h/500/q/80" group-title="「娱乐」", 林正英经典
-http://cfss.cc/cdn/yy/1351505899.flv
 #EXTINF:-1 tvg-logo="https://live.yang-1989.eu.org/icons/huya" group-title="「娱乐」", 林正英经典
 http://cfss.cc/cdn/huya/30830295.flv
+#EXTINF:-1 tvg-logo="http://zonemin.bs2dl.yy.com/group16/M00/001a56ac5f954e92926505c86500f5e4.jpg?imageview/4/0/w/400/h/500/q/80" group-title="「娱乐」", 林正英经典
+http://cfss.cc/cdn/yy/1351505899.flv
 #EXTINF:-1 tvg-logo="https://live.yang-1989.eu.org/icons/huya" group-title="「娱乐」", 家有儿女
 https://live.metshop.top/huya/11352872
 #EXTINF:-1 tvg-logo="https://live.yang-1989.eu.org/icons/huya" group-title="「娱乐」", 家有儿女
@@ -108,7 +108,7 @@ http://cfss.cc/cdn/yy/1354490667.flv
 #EXTINF:-1 tvg-logo="http://emyfs.bs2cdn.yy.com/offlineIndividuationCover/5NSysu69Vqi3g0IIWQoIQg.jpg?imageview/4/0/w/400/h/500/q/80" group-title="「娱乐」", 新白娘子传奇
 http://cfss.cc/cdn/yy/1354930969.flv
 #EXTINF:-1 tvg-logo="http://emyfs.bs2cdn.yy.com/Y2RiYTJhNmMtMzEzNC00N2M4LTlmN2YtODNiY2MzNzRiMWRj.png?imageview/4/0/w/400/h/500/q/80" group-title="「娱乐」" ,仙剑奇侠传
-http://cfss.cc/cdn/yy/1382749903.flv
+https://live.metshop.top/yy/1382749903
 #EXTINF:-1 #EXTINF:-1 tvg-logo="https://live.yang-1989.eu.org/icons/huya" group-title="「娱乐」", 白蛇传
 https://live.metshop.top/huya/21241798
 #EXTINF:-1 tvg-logo="https://live.yang-1989.eu.org/icons/huya" group-title="「娱乐」", 济公
@@ -132,9 +132,9 @@ https://live.metshop.top/yy/1382749917
 #EXTINF:-1 tvg-logo="https://live.yang-1989.eu.org/icons/huya" group-title="「娱乐」", 穆桂英挂帅
 https://live.metshop.top/huya/30080248
 #EXTINF:-1 tvg-logo="http://emyfs.bs2cdn.yy.com/offlineIndividuationCover/2V9b1FB1iuwm7QeOOW2X8T.jpg?imageview/4/0/w/400/h/500/q/80" group-title="「娱乐」", 康熙微服私访记
-http://cfss.cc/cdn/yy/1352811698.flv
-#EXTINF:-1 tvg-logo="http://emyfs.bs2cdn.yy.com/offlineIndividuationCover/2V9b1FB1iuwm7QeOOW2X8T.jpg?imageview/4/0/w/400/h/500/q/80" group-title="「娱乐」", 康熙微服私访记
 http://cfss.cc/cdn/huya/11342418.flv
+#EXTINF:-1 tvg-logo="http://emyfs.bs2cdn.yy.com/offlineIndividuationCover/2V9b1FB1iuwm7QeOOW2X8T.jpg?imageview/4/0/w/400/h/500/q/80" group-title="「娱乐」", 康熙微服私访记
+http://cfss.cc/cdn/yy/1352811698.flv
 #EXTINF:-1 #EXTINF:-1 tvg-logo="https://live.yang-1989.eu.org/icons/huya" group-title="「娱乐」", 还珠格格
 http://cfss.cc/cdn/huya/30080241.flv
 #EXTINF:-1 tvg-logo="http://emyfs.bs2cdn.yy.com/MzMwMGVjZjktOTUwMC00MDQ1LWJlYjYtMDFiNzNhNWE0OTc2.jpg?imageview/4/0/w/400/h/500/q/80" group-title="「娱乐」", 神探狄仁杰
@@ -349,10 +349,10 @@ https://live.metshop.top/huya/20969143
 https://live.metshop.top/huya/30080237
 #EXTINF:-1 tvg-logo="https://huyaimg.msstatic.com/avatar/1074/d5/a27f2ceed4e3069075c2125421c2e1_180_135.jpg?1726825202" group-title="「娱乐」", 泰国吃播
 https://live.metshop.top/huya/24692390
-#EXTINF:-1 tvg-logo="https://apic.douyucdn.cn/upload/avatar/face/201606/17/7ddff7b37e79dcffd9a99f95e9229c29_big.jpg" group-title="「娱乐」", 韩国吃播
-https://douyu.445569.xyz/live/692533
 #EXTINF:-1 tvg-logo="https://apic.douyucdn.cn/upload/avatar_v3/202303/d5faa59d9d21441ba70d2bcbc5c19b78_big.jpg" group-title="「娱乐」", 韩国吃播
 https://douyu.445569.xyz/live/11283504
+#EXTINF:-1 tvg-logo="https://apic.douyucdn.cn/upload/avatar/face/201606/17/7ddff7b37e79dcffd9a99f95e9229c29_big.jpg" group-title="「娱乐」", 韩国吃播
+https://douyu.445569.xyz/live/692533
 #EXTINF:-1 tvg-logo="https://apic.douyucdn.cn/upload/avatar_v3/201901/e6a5f489b3544b40a21ce439fdfd03f6_big.jpg" group-title="「原创」", 暴走漫画
 https://douyu.445569.xyz/live/1275878
 #EXTINF:-1 tvg-logo="https://ghproxy.net/raw.githubusercontent.com/suxuang/myIPTV/main/img/猫和老鼠.png" group-title="「动画」", 猫和老鼠
@@ -427,9 +427,13 @@ https://live.metshop.top/huya/29982655
 https://live.metshop.top/huya/20985834
 #EXTINF:-1 tvg-logo="https://ghproxy.net/raw.githubusercontent.com/suxuang/myIPTV/main/img/喜羊羊灰太狼.png" group-title="「动画」", 喜羊羊与灰太狼
 https://live.metshop.top/huya/23865080
-#EXTINF:-1 tvg-logo="https://live.yang-1989.eu.org/icons/huya" group-title="「动画」", 中华小当家
+#EXTINF:-1 tvg-logo="https://epg.112114.xyz/logo/%E6%84%A4%E6%80%92%E7%9A%84%E5%B0%8F%E9%B8%9F.png" group-title="「动画」",愤怒的小鸟
+https://live.metshop.top/huya/22487821
+#EXTINF:-1 tvg-logo="https://epg.112114.xyz/logo/%E6%88%91%E7%9A%84%E4%B8%96%E7%95%8C.png" group-title="「动画」",我的世界
+https://live.metshop.top/huya/374579
+#EXTINF:-1 tvg-logo="https://live.yang-1989.eu.org/icons/huya" group-title="「动画」", 厨神小当家
 https://live.metshop.top/huya/11342413
-#EXTINF:-1 tvg-logo="https://live.yang-1989.eu.org/icons/huya" group-title="「动画」", 中华小当家
+#EXTINF:-1 tvg-logo="https://live.yang-1989.eu.org/icons/huya" group-title="「动画」", 厨神小当家
 https://live.metshop.top/huya/24257300
 #EXTINF:-1 tvg-logo="https://live.yang-1989.eu.org/icons/huya" group-title="「动画」", 名侦探柯南
 https://live.metshop.top/huya/30080236
@@ -1036,8 +1040,8 @@ http://113.98.11.46:3000/738910914
 http://113.98.11.46:3000/961023778
 #EXTINF:-1 tvg-name="黑龙江卫视" group-title="「央卫」",黑龙江卫视
 http://113.98.11.46:3000/738906901
-#EXTINF:-1 tvg-name="红牛运动" group-title="「央卫」",红牛运动
-http://rbmn-live.akamaized.net:80/hls/live/590964/BoRB-AT/master_1660.m3u8
+#EXTINF:-1 tvg-logo="https://epg.112114.xyz/logo/%E6%B9%96%E5%8D%97%E7%94%B5%E8%A7%86%E5%89%A7.png" group-title="「央卫」",湖南电视剧
+https://phoneal.qing.mgtv.com/nn_live/nn_x64/Y2RuZXhfaWQ9YWxfaGxzX2xkdnQmZT02OTE0NjA0JnY9MSZpZD1ITldTWkdTVCZzPTcwN2RiYTc2YzJjNmJmMTQ4MmUyZGYzOWU2NWM3YWFi/HNDSJMPP360.m3u8
 
 #EXTINF:-1 group-title="「央卫」", 赛事经典
 http://2280.eu.org:1234/646596895
@@ -1083,6 +1087,8 @@ http://mg.cttv.vip/961930263
 http://175.24.134.198:1234/961930263
 #EXTINF:-1 group-title="「央卫」", 快乐垂钓
 http://dassby.qqff.top:99/live/快乐垂钓/index.m3u8
+#EXTINF:-1 group-title="「央卫」",书画频道
+http://8.137.121.66:20241/968663920
 #EXTINF:-1 group-title="「央卫」", 书画频道
 http://2280.eu.org:1234/968663920
 #EXTINF:-1 group-title="「央卫」", 书画频道
@@ -1095,6 +1101,8 @@ http://175.24.134.198:1234/968663920
 http://dassby.qqff.top:99/live/书画/index.m3u8
 #EXTINF:-1 group-title="「央卫」", 环球旅游
 http://2280.eu.org:1234/958475356
+#EXTINF:-1 tvg-logo="https://epg.112114.xyz/logo/%E7%8E%AF%E7%90%83%E6%97%85%E6%B8%B8.png" group-title="「央卫」",环球旅游
+http://8.137.121.66:20241/958475356
 #EXTINF:-1 group-title="「央卫」", 环球旅游
 http://my1nas.dpdns.org:1234/958475356
 #EXTINF:-1 group-title="「央卫」", 环球旅游
@@ -1119,6 +1127,28 @@ http://175.24.134.198:1234/961930369
 http://dassby.qqff.top:99/live/梨园/index.m3u8
 #EXTINF:-1 group-title="「央卫」", 岭南戏曲
 http://120.198.84.146:9901/tsfile/live/1004_1.m3u8
+#EXTINF:-1 tvg-logo="https://epg.112114.xyz/logo/%E5%B2%AD%E5%8D%97%E6%88%8F%E6%9B%B2.png" group-title="「央卫」",岭南戏曲
+http://120.238.84.45:9901/tsfile/live/1095_1.m3u8?key=txiptv&playlive=1&authid=0
+#EXTINF:-1 tvg-logo="https://epg.112114.xyz/logo/%E9%99%95%E8%A5%BF%E7%A7%A6%E8%85%94%E9%A2%91%E9%81%93.png" group-title="「央卫」",陕西秦腔
+http://8.137.121.66:20241/956909303
+#EXTINF:-1 tvg-logo="https://epg.112114.xyz/logo/%E9%99%95%E8%A5%BF%E7%A7%A6%E8%85%94%E9%A2%91%E9%81%93.png" group-title="「央卫」",陕西秦腔
+http://mg.cttv.vip/migu.php?pid=956909303
+#EXTINF:-1 group-title="「央卫」",陕西秦腔
+http://gxlive.snrtv.com/sx5-SD.m3u8
+#EXTINF:-1 group-title="「央卫」",陕西秦腔
+http://bobohome.ignorelist.com:20247/migu?id=956909303
+#EXTINF:-1 tvg-logo="https://epg.112114.xyz/logo/%E8%80%81%E6%95%85%E4%BA%8B.png" group-title="「央卫」",老故事
+http://8.137.121.66:20241/884121956
+#EXTINF:-1 group-title="「央卫」",老故事
+http://mg.cttv.vip/migu.php?pid=884121956
+#EXTINF:-1 group-title="「央卫」",老故事
+http://bobohome.ignorelist.com:20247/migu?id=884121956
+#EXTINF:-1 tvg-logo="https://epg.112114.xyz/logo/%E5%8F%91%E7%8E%B0%E4%B9%8B%E6%97%85.png" group-title="「央卫」",发现之旅
+http://8.137.121.66:20241/624878970
+#EXTINF:-1 group-title="「央卫」",发现之旅
+http://mg.cttv.vip/migu.php?pid=624878970
+#EXTINF:-1 group-title="「央卫」",发现之旅
+http://bobohome.ignorelist.com:20247/migu?id=624878970
 #EXTINF:-1 group-title="「央卫」", 第一剧场
 http://landedong.weixiaofu.cn:10087/udp/239.76.254.49:9000
 #EXTINF:-1 group-title="「央卫」", 第一剧场
@@ -1159,6 +1189,10 @@ http://landedong.weixiaofu.cn:10087/udp/239.76.254.57:9000
 http://www.yyf1991.top:9999/rtp/233.18.204.179:5140
 #EXTINF:-1 group-title="「央卫」", 世界地理
 http://dassby.qqff.top:99/live/世界地理/index.m3u8
+#EXTINF:-1 tvg-logo="https://epg.112114.xyz/logo/%E7%86%8A%E7%8C%AB%E9%A2%91%E9%81%9301%E9%AB%98%E6%B8%85.png" group-title="「央卫」",熊猫频道
+http://8.137.121.66:20241/609158151
+#EXTINF:-1 tvg-logo="https://epg.112114.xyz/logo/%E7%86%8A%E7%8C%AB%E9%A2%91%E9%81%931.png" group-title="「央卫」",熊猫频道
+http://8.137.121.66:20241/608933610
 
 #EXTINF:-1 group-title="「央卫」", 嘉佳卡通
 https://a8.061899.xyz/mg/jjkt
@@ -1513,8 +1547,6 @@ http://ottrrs.hl.chinamobile.com/PLTV/88888888/224/3221225738/index.m3u8
 http://ottrrs.hl.chinamobile.com/PLTV/88888888/224/3221225716/index.m3u8
 #EXTINF:-1 tvg-name="超级电影" group-title="「央卫」", ,超级电影
 http://ottrrs.hl.chinamobile.com/PLTV/88888888/224/3221225717/index.m3u8
-#EXTINF:-1 tvg-name="哒啵赛事" group-title="「央卫」", ,哒啵赛事
-http://ottrrs.hl.chinamobile.com/PLTV/88888888/224/3221225675/index.m3u8
 #EXTINF:-1 tvg-name="金牌综艺" group-title="「央卫」", ,金牌综艺
 http://ottrrs.hl.chinamobile.com/PLTV/88888888/224/3221225666/index.m3u8
 #EXTINF:-1 tvg-name="爱情喜剧" group-title="「央卫」", ,爱情喜剧
@@ -1572,8 +1604,12 @@ http://ottrrs.hl.chinamobile.com/PLTV/88888888/224/3221225729/index.m3u8
 #EXTINF:-1 tvg-name="卡酷少儿" group-title="「央卫」", ,卡酷少儿
 http://39.134.67.108/PLTV/88888888/224/3221225562/1.m3u8
 
+#EXTINF:-1 tvg-name="红牛运动" group-title="「体育」",红牛运动
+http://rbmn-live.akamaized.net:80/hls/live/590964/BoRB-AT/master_1660.m3u8
 #EXTINF:-1 tvg-name="劲爆体育" tvg-logo="" group-title="「体育」", 劲爆体育
 http://120.238.94.82:9901/tsfile/live/1086_1.m3u8
+#EXTINF:-1 tvg-logo="https://epg.112114.xyz/logo/%E5%A4%A9%E6%B4%A5%E4%BD%93%E8%82%B2.png" group-title="「体育」",天津体育
+http://168250.xyz:1111/rtp/239.5.1.3:5000#http://63.141.230.178:82/gslb/zbdq5.m3u8?id=tjtv5
 #EXTINF:-1 tvg-name="广东体育" tvg-logo="" group-title="「体育」", 广东体育
 http://120.198.95.220:9901/tsfile/live/1013_1.m3u8?key=txiptv&playlive=1&down=1
 #EXTINF:-1 tvg-name="广东体育" tvg-logo="" group-title="「体育」", 广东体育
@@ -1624,6 +1660,8 @@ http://landedong.weixiaofu.cn:10087/udp/239.76.254.58:9000
 http://www.yyf1991.top:9999/rtp/233.18.204.177:5140
 #EXTINF:-1 group-title="「体育」", 央视台球
 http://dassby.qqff.top:99/live/央视台球/index.m3u8
+#EXTINF:-1 tvg-logo="https://epg.112114.xyz/logo/FIFA%2B.png" group-title="「体育」",FIFA+
+https://d2w9q46ikgrcwx.cloudfront.net/v1/master/3722c60a815c199d9c0ef36c5b73da68a62b09d1/cc-of5cbk3sav3w5/v1/sysdata_s_p_a_fifa_7/samsungheadend_us/latest/main/hls/playlist.m3u8
 #EXTINF:-1 group-title="「体育」",篮球专场
 https://live.metshop.top/huya/27949551
 #EXTINF:-1 group-title="「体育」",足球专场
