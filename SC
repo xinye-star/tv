@@ -217,8 +217,14 @@ https://live.metshop.top/yy/1354930939
 https://live.metshop.top/yy/1382736892
 #EXTINF:-1 tvg-logo="http://emyfs.bs2cdn.yy.com/anchorCover/7M8v3L9cNi1EiaHNyvVj6F.jpg?imageview/4/0/w/400/h/500/q/80" group-title="「娱乐」", 辣警狂花
 https://live.metshop.top/yy/1382745110
-#EXTINF:-1 tvg-logo="http://emyfs.bs2cdn.yy.com/anchorCover/NDgxYzJjODUtZGU4OS00ZmMzLWJmOWItMDI2YTUyYzcwZTM1.jpg?imageview/4/0/w/400/h/500/q/80" group-title="「娱乐」", 迷网-警匪悬疑港剧
+#EXTINF:-1 tvg-logo="https://live.yang-1989.eu.org/icons/yy" group-title="「娱乐」", 鉴证实录
+http://cfss.cc/cdn/yy/1356341389.flv
+#EXTINF:-1 tvg-logo="https://live.yang-1989.eu.org/icons/huya" group-title="「娱乐」", 谈判专家
+https://live.metshop.top/huya/23863833
+#EXTINF:-1 tvg-logo="https://live.yang-1989.eu.org/icons/yy" group-title="「娱乐」", 迷网-警匪悬疑港剧
 https://live.metshop.top/yy/1354888747
+#EXTINF:-1 tvg-logo="https://live.yang-1989.eu.org/icons/huya" group-title="「娱乐」", 无心法师
+https://live.metshop.top/huya/30080233
 #EXTINF:-1 tvg-logo="https://live.yang-1989.eu.org/icons/huya" group-title="「娱乐」", 开端
 https://live.metshop.top/huya/11342397
 #EXTINF:-1 tvg-logo="http://emyfs.bs2cdn.yy.com/offlineIndividuationCover/18jsZi1O753ulsJvkrgswO.jpg?imageview/4/0/w/400/h/500/q/80" group-title="「娱乐」", 火蓝刀锋
