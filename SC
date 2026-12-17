@@ -32,7 +32,7 @@ http://cfss.cc/cdn/yy/10392315.flv#https://live.metshop.top/yy/10392315
 #EXTINF:-1 tvg-logo="https://mobilelivephoto.bs2dl.yy.com/group16/M00/f444be7f5d1d43d399588a9cf4c27aa5.jpg?imageview/4/0/w/400/h/500/q/80" group-title="「娱乐」", 武林外传
 https://lvbdcdncmn.inter.71edge.com/tslive/l1/c52_lb_553_300_t10/I67sb6wvoWaxfjPEdSuB8xyBShFln4Poub7LGIzPt5oGLcKaLXD21aR_t20nEIxJFmaf_i6EYQ77gA-gLJ3xOTtq6K7hpgCREwLfbuNMXruJdFta9-ai9bYk4cTMbhQgRh9SCkE3yt46X4E0qOVADDdga3TMRSLnFscFYr-_s4Sd2sgykmnFa4-hdgX9599FiW_RX5VYGH9B1jyj748_CAu4VgqqTDwxUx8w556tCWY7mlb1r84RWuip72e4H8-HkUuBUoFeD4aw9m1HOUfgwx7ixDqJUFOmq9F-LeKLTZ2Ap6fobRuaUiaSqHsCWvuy9XWe5KWBiZv6bUJ8oAuqkA/1a6758d872929c8d41a7629db52a831f7/c52_lb_553_300_t10.m3u8?key=0baa5db205ac0d29618a2e8d7964b7e4e&dis_t=1752408084&uuid=6f1d53dc-6873a014-459&qdpv=3&qd_bid=1&qd_sft=0&pv=0.1&cpt=0
 #EXTINF:-1 tvg-logo="https://live.yang-1989.eu.org/icons/yy" group-title="「娱乐」", 武林外传
-http://cfss.cc/cdn/yy/1394000563.flv
+https://lunbo.ottiptv.cc/yy/1394000563
 #EXTINF:-1 tvg-logo="https://mobilelivephoto.bs2dl.yy.com/group16/M00/f444be7f5d1d43d399588a9cf4c27aa5.jpg?imageview/4/0/w/400/h/500/q/80" group-title="「娱乐」", 武林外传
 http://cfss.cc/cdn/yy/1355652820.flv
 #EXTINF:-1 tvg-logo="http://emyfs.bs2cdn.yy.com/individuationCover/1aviwPI17pE7aIRE58huov.jpg?imageview/4/0/w/400/h/500/q/80" group-title="「娱乐」", 武林外传
@@ -42,7 +42,7 @@ https://live.metshop.top/huya/11336726
 #EXTINF:-1 tvg-logo="https://live.yang-1989.eu.org/icons/douyu" group-title="「娱乐」", 爱情公寓
 https://douyu.445569.xyz/live/12817608
 #EXTINF:-1 tvg-logo="https://live.yang-1989.eu.org/icons/douyu" group-title="「娱乐」", 爱情公寓
-https://douyu.445569.xyz/live/4105989
+https://douyu.445569.xyz/live/4105989#https://lunbo.ottiptv.cc/douyu/4105989
 #EXTINF:-1 tvg-logo="https://live.yang-1989.eu.org/icons/huya" group-title="「娱乐」", 西游记
 http://cfss.cc/cdn/huya/26355861.flv#https://live.metshop.top/huya/26355861
 #EXTINF:-1 tvg-logo="https://live.yang-1989.eu.org/icons/huya" group-title="「娱乐」", 西游记续
@@ -76,11 +76,11 @@ https://live.metshop.top/yy/1382851582
 #EXTINF:-1 tvg-logo="http://emyfs.bs2cdn.yy.com/offlineIndividuationCover/2ry42aGnzFEIIRPHFRmnfA.jpg?imageview/4/0/w/400/h/500/q/80" group-title="「娱乐」", 二号交通站
 https://live.metshop.top/yy/1382735582
 #EXTINF:-1 tvg-logo="https://mobilelivephoto.bs2dl.yy.com/group16/M00/a712a00278814e80a3f20e8638655d74.jpg?imageview/4/0/w/400/h/500/q/80" group-title="「娱乐」", 亮剑
-http://cfss.cc/cdn/yy/1355052097.flv
+http://cfss.cc/cdn/yy/1355052097.flv#https://lunbo.ottiptv.cc/yy/1355052097
 #EXTINF:-1 tvg-logo="https://mobilelivephoto.bs2dl.yy.com/group16/M00/0ebd4bf90e504b16aea843ac79cb7738.jpg?imageview/4/0/w/400/h/500/q/80" group-title="「娱乐」", 亮剑
 http://cfss.cc/cdn/yy/1356043643.flv
 #EXTINF:-1 tvg-logo="https://mobilelivephoto.bs2dl.yy.com/group16/M00/46cc76b73bb24e86beb41c25754fc4b1.jpg?imageview/4/0/w/400/h/500/q/80" group-title="「娱乐」", 亮剑
-http://cfss.cc/cdn/yy/1382658790.flv
+http://cfss.cc/cdn/yy/1382658790.flv#https://lunbo.ottiptv.cc/yy/1382658790
 #EXTINF:-1 tvg-logo="https://live.yang-1989.eu.org/icons/huya" group-title="「娱乐」", 渗透
 https://live.metshop.top/huya/30080244
 #EXTINF:-1 tvg-logo="http://emyfs.bs2cdn.yy.com/anchorCover/65e5a0d4979d5e295d777a25.jpg?imageview/4/0/w/400/h/500/q/80" group-title="「娱乐」", 风筝
@@ -104,9 +104,9 @@ http://cfss.cc/cdn/huya/30523326.flv#https://live.metshop.top/huya/30523326
 #EXTINF:-1 #EXTINF:-1 tvg-logo="https://live.yang-1989.eu.org/icons/huya" group-title="「娱乐」", 快乐星球
 https://live.metshop.top/huya/21059600
 #EXTINF:-1 tvg-logo="http://emyfs.bs2cdn.yy.com/offlineIndividuationCover/5NSysu69Vqi3g0IIWQoIQg.jpg?imageview/4/0/w/400/h/500/q/80" group-title="「娱乐」", 新白娘子传奇
-http://cfss.cc/cdn/yy/1354490667.flv
+https://lunbo.ottiptv.cc/yy/1354930969
 #EXTINF:-1 tvg-logo="http://emyfs.bs2cdn.yy.com/offlineIndividuationCover/5NSysu69Vqi3g0IIWQoIQg.jpg?imageview/4/0/w/400/h/500/q/80" group-title="「娱乐」", 新白娘子传奇
-http://cfss.cc/cdn/yy/1354930969.flv
+http://cfss.cc/cdn/yy/1354490667.flv
 #EXTINF:-1 tvg-logo="http://emyfs.bs2cdn.yy.com/Y2RiYTJhNmMtMzEzNC00N2M4LTlmN2YtODNiY2MzNzRiMWRj.png?imageview/4/0/w/400/h/500/q/80" group-title="「娱乐」" ,仙剑奇侠传
 https://live.metshop.top/yy/1382749903
 #EXTINF:-1 #EXTINF:-1 tvg-logo="https://live.yang-1989.eu.org/icons/huya" group-title="「娱乐」", 白蛇传
@@ -199,6 +199,8 @@ https://live.metshop.top/huya/30080222
 https://live.metshop.top/huya/22188414
 #EXTINF:-1 tvg-logo="https://live.yang-1989.eu.org/icons/huya" group-title="「娱乐」", 重案六组
 https://live.metshop.top/huya/23482266
+#EXTINF:-1 tvg-logo="http://emyfs.bs2cdn.yy.com/offlineIndividuationCover/6wqgydBSXhqmN2rowmVkEV.jpg?imageview/4/0/w/400/h/500/q/80" group-title="「娱乐」", 真实案件系列
+http://cfss.cc/cdn/yy/1382671124.flv
 #EXTINF:-1 tvg-logo="https://huyaimg.msstatic.com/avatar/1071/c0/6e13fe1fc9a58ee88ce3945e5d161c_180_135.jpg?1582216902" group-title="「娱乐」", 案发现场
 https://live.metshop.top/huya/20432231
 #EXTINF:-1 tvg-logo="https://diy-assets.msstatic.com/cqhfolder/NewDefault.png" group-title="「娱乐」", 刑事侦缉档案
@@ -217,12 +219,16 @@ https://live.metshop.top/yy/1354930939
 https://live.metshop.top/yy/1382736892
 #EXTINF:-1 tvg-logo="http://emyfs.bs2cdn.yy.com/anchorCover/7M8v3L9cNi1EiaHNyvVj6F.jpg?imageview/4/0/w/400/h/500/q/80" group-title="「娱乐」", 辣警狂花
 https://live.metshop.top/yy/1382745110
-#EXTINF:-1 tvg-logo="https://live.yang-1989.eu.org/icons/yy" group-title="「娱乐」", 鉴证实录
-http://cfss.cc/cdn/yy/1356341389.flv
 #EXTINF:-1 tvg-logo="https://live.yang-1989.eu.org/icons/huya" group-title="「娱乐」", 谈判专家
 https://live.metshop.top/huya/23863833
+#EXTINF:-1 #EXTINF:-1 tvg-logo="https://live.yang-1989.eu.org/icons/yy" group-title="zonghe", 叛逃
+https://lunbo.ottiptv.cc/yy/1350670730
 #EXTINF:-1 tvg-logo="https://live.yang-1989.eu.org/icons/yy" group-title="「娱乐」", 迷网-警匪悬疑港剧
 https://live.metshop.top/yy/1354888747
+#EXTINF:-1 tvg-logo="http://emyfs.bs2cdn.yy.com/anchorCover/3oUhQmLDz7BiyLlK2QrA44.jpg?imageview/4/0/w/400/h/500/q/80" group-title="zonghe", 港剧-警犬巴打
+https://lunbo.ottiptv.cc/yy/1354932397
+#EXTINF:-1 tvg-logo="https://live.yang-1989.eu.org/icons/yy" group-title="「娱乐」", 鉴证实录
+http://cfss.cc/cdn/yy/1356341389.flv
 #EXTINF:-1 tvg-logo="https://live.yang-1989.eu.org/icons/huya" group-title="「娱乐」", 无心法师
 https://live.metshop.top/huya/30080233
 #EXTINF:-1 tvg-logo="https://live.yang-1989.eu.org/icons/huya" group-title="「娱乐」", 开端
@@ -319,8 +325,6 @@ https://live.metshop.top/huya/20969137
 http://cfss.cc/cdn/yy/1382745091.flv#https://live.metshop.top/yy/1382745091
 #EXTINF:-1 tvg-logo="https://live.yang-1989.eu.org/icons/huya" group-title="「娱乐」", 阴阳路系列
 https://live.metshop.top/huya/27318871
-#EXTINF:-1 tvg-logo="http://emyfs.bs2cdn.yy.com/offlineIndividuationCover/6wqgydBSXhqmN2rowmVkEV.jpg?imageview/4/0/w/400/h/500/q/80" group-title="「娱乐」", 真实案件系列
-http://cfss.cc/cdn/yy/1382671124.flv
 #EXTINF:-1 tvg-logo="http://emyfs.bs2cdn.yy.com/N2E5YTk3M2EtZDQxZS00MDVkLWJjYmItMzM2OTdmZTVjMWE5.jpg?imageview/4/0/w/400/h/500/q/80" group-title="「娱乐」", 爆笑小品大合集
 https://live.metshop.top/yy/1382736821
 #EXTINF:-1 tvg-logo="http://emyfs.bs2cdn.yy.com/MDEwNWZkZTEtMWU2MC00MGJhLWEyZTQtYWE1ZWJiZTA2Mzgy.jpg?imageview/4/0/w/400/h/500/q/80" group-title="「娱乐」", 赵本山《蓝光版》
