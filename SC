@@ -40,9 +40,9 @@ http://cfss.cc/cdn/yy/1355344777.flv
 #EXTINF:-1 tvg-logo="https://live.yang-1989.eu.org/icons/huya" group-title="「娱乐」", 爱情公寓
 https://live.metshop.top/huya/11336726
 #EXTINF:-1 tvg-logo="https://live.yang-1989.eu.org/icons/douyu" group-title="「娱乐」", 爱情公寓
-https://douyu.445569.xyz/live/12817608
-#EXTINF:-1 tvg-logo="https://live.yang-1989.eu.org/icons/douyu" group-title="「娱乐」", 爱情公寓
 https://douyu.445569.xyz/live/4105989#https://lunbo.ottiptv.cc/douyu/4105989
+#EXTINF:-1 tvg-logo="https://live.yang-1989.eu.org/icons/douyu" group-title="「娱乐」", 爱情公寓
+https://douyu.445569.xyz/live/12817608
 #EXTINF:-1 tvg-logo="https://live.yang-1989.eu.org/icons/huya" group-title="「娱乐」", 西游记
 http://cfss.cc/cdn/huya/26355861.flv#https://live.metshop.top/huya/26355861
 #EXTINF:-1 tvg-logo="https://live.yang-1989.eu.org/icons/huya" group-title="「娱乐」", 西游记续
