@@ -221,11 +221,11 @@ https://live.metshop.top/yy/1382736892
 https://live.metshop.top/yy/1382745110
 #EXTINF:-1 tvg-logo="https://live.yang-1989.eu.org/icons/huya" group-title="「娱乐」", 谈判专家
 https://live.metshop.top/huya/23863833
-#EXTINF:-1 #EXTINF:-1 tvg-logo="https://live.yang-1989.eu.org/icons/yy" group-title="zonghe", 叛逃
+#EXTINF:-1 #EXTINF:-1 tvg-logo="https://live.yang-1989.eu.org/icons/yy" group-title="「娱乐」", 叛逃
 https://lunbo.ottiptv.cc/yy/1350670730
 #EXTINF:-1 tvg-logo="https://live.yang-1989.eu.org/icons/yy" group-title="「娱乐」", 迷网-警匪悬疑港剧
 https://live.metshop.top/yy/1354888747
-#EXTINF:-1 tvg-logo="http://emyfs.bs2cdn.yy.com/anchorCover/3oUhQmLDz7BiyLlK2QrA44.jpg?imageview/4/0/w/400/h/500/q/80" group-title="zonghe", 港剧-警犬巴打
+#EXTINF:-1 tvg-logo="http://emyfs.bs2cdn.yy.com/anchorCover/3oUhQmLDz7BiyLlK2QrA44.jpg?imageview/4/0/w/400/h/500/q/80" group-title="「娱乐」", 港剧-警犬巴打
 https://lunbo.ottiptv.cc/yy/1354932397
 #EXTINF:-1 tvg-logo="https://live.yang-1989.eu.org/icons/yy" group-title="「娱乐」", 鉴证实录
 http://cfss.cc/cdn/yy/1356341389.flv
@@ -363,7 +363,7 @@ https://live.metshop.top/huya/24692390
 https://douyu.445569.xyz/live/11283504
 #EXTINF:-1 tvg-logo="https://apic.douyucdn.cn/upload/avatar/face/201606/17/7ddff7b37e79dcffd9a99f95e9229c29_big.jpg" group-title="「娱乐」", 韩国吃播
 https://douyu.445569.xyz/live/692533
-#EXTINF:-1 tvg-logo="https://apic.douyucdn.cn/upload/avatar_v3/201901/e6a5f489b3544b40a21ce439fdfd03f6_big.jpg" group-title="「原创」", 暴走漫画
+#EXTINF:-1 tvg-logo="https://apic.douyucdn.cn/upload/avatar_v3/201901/e6a5f489b3544b40a21ce439fdfd03f6_big.jpg" group-title="「娱乐」", 暴走漫画
 https://douyu.445569.xyz/live/1275878
 #EXTINF:-1 tvg-logo="https://ghproxy.net/raw.githubusercontent.com/suxuang/myIPTV/main/img/猫和老鼠.png" group-title="「动画」", 猫和老鼠
 https://live.metshop.top/huya/11352879
