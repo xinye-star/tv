@@ -371,6 +371,8 @@ https://live.metshop.top/huya/11352879
 https://douyu.445569.xyz/live/3949681
 #EXTINF:-1 tvg-logo="https://diy-assets.msstatic.com/cqhfolder/NewDefault.png" group-title="「动画」", 海绵宝宝
 https://live.metshop.top/huya/11352919
+#EXTINF:-1 tvg-logo="https://i0.hdslb.com/bfs/live-key-frame/keyframe12191515000014495324pofzaa.jpg" group-title="「动画」", 海绵宝宝
+https://lunbo.ottiptv.cc/bilibili/14495324
 #EXTINF:-1 tvg-logo="https://apic.douyucdn.cn/upload/avatar_v3/202304/ca72a1d2f56943428ef0ecdc04bfa10b_big.jpg" group-title="「动画」", 成龙历险记
 https://douyu.445569.xyz/live/2287949
 #EXTINF:-1 tvg-logo="https://apic.douyucdn.cn/upload/avatar_v3/202304/ca72a1d2f56943428ef0ecdc04bfa10b_big.jpg" group-title="「动画」", 成龙历险记
