@@ -4,7 +4,7 @@ http://cfss.cc/cdn/yy/1352227153.flv#https://live.metshop.top/yy/1352227153
 #EXTINF:-1 tvg-logo="http://zonemin.bs2dl.yy.com/group16/M00/e89a347e69b44e4eb563520eedfc88eb.jpg?imageview/4/0/w/400/h/500/q/80" group-title="「娱乐」", 燕双鹰
 http://cfss.cc/cdn/yy/1354143942.flv#https://live.metshop.top/yy/1354143942
 #EXTINF:-1 #EXTINF:-1 tvg-logo="https://live.yang-1989.eu.org/icons/douyu" group-title="「娱乐」", 燕双鹰
-https://douyu.445569.xyz/live/11931032
+https://lunbo.ottiptv.cc/douyu/11931032
 #EXTINF:-1 tvg-logo="http://emyfs.bs2cdn.yy.com/anchorCover/NTU5MzlhNGEtNGZmYi00YTBmLWFiYmYtYWVmMjRlYjNjYmFj.jpg?imageview/4/0/w/400/h/500/q/80" group-title="「娱乐」", 伪装者
 https://live.metshop.top/yy/1354936244
 #EXTINF:-1 tvg-logo="http://emyfs.bs2cdn.yy.com/anchorCover/64bf7bd8fef11f0828fa8312.jpg?imageview/4/0/w/400/h/500/q/80" group-title="「娱乐」", 伪装者
@@ -14,7 +14,7 @@ http://cfss.cc/cdn/yy/1508456184.flv
 #EXTINF:-1 tvg-logo="https://mobilelivephoto.bs2dl.yy.com/group16/M00/4d21cf49a81f4eccb51a31c4c9142295.jpg?imageview/4/0/w/400/h/500/q/80" group-title="「娱乐」", 火凤凰
 http://cfss.cc/cdn/yy/1463088777.flv
 #EXTINF:-1 tvg-logo="https://live.yang-1989.eu.org/icons/douyu" group-title="「娱乐」", 子弹上膛+利刃
-https://douyu.445569.xyz/live/1274132
+https://lunbo.ottiptv.cc/douyu/1274132
 #EXTINF:-1 tvg-logo="https://live.yang-1989.eu.org/icons/huya" group-title="「娱乐」", 利刃出鞘
 https://live.metshop.top/huya/21241783
 #EXTINF:-1 tvg-logo="https://live.yang-1989.eu.org/icons/yy" group-title="「娱乐」", 利刃出鞘
@@ -40,15 +40,15 @@ http://cfss.cc/cdn/yy/1355344777.flv
 #EXTINF:-1 tvg-logo="https://live.yang-1989.eu.org/icons/huya" group-title="「娱乐」", 爱情公寓
 https://live.metshop.top/huya/11336726
 #EXTINF:-1 tvg-logo="https://live.yang-1989.eu.org/icons/douyu" group-title="「娱乐」", 爱情公寓
-https://douyu.445569.xyz/live/4105989#https://lunbo.ottiptv.cc/douyu/4105989
+https://lunbo.ottiptv.cc/douyu/4105989
 #EXTINF:-1 tvg-logo="https://live.yang-1989.eu.org/icons/douyu" group-title="「娱乐」", 爱情公寓
-https://douyu.445569.xyz/live/12817608
+https://lunbo.ottiptv.cc/douyu/12817608
 #EXTINF:-1 tvg-logo="https://live.yang-1989.eu.org/icons/huya" group-title="「娱乐」", 西游记
 http://cfss.cc/cdn/huya/26355861.flv#https://live.metshop.top/huya/26355861
 #EXTINF:-1 tvg-logo="https://live.yang-1989.eu.org/icons/huya" group-title="「娱乐」", 西游记续
 http://cfss.cc/cdn/huya/20985836.flv#https://live.metshop.top/huya/20985836
 #EXTINF:-1 tvg-logo="https://apic.douyucdn.cn/upload/avatar_v3/202204/c8551e211d0f4e0e8d0e40501355d35f_big.jpg" group-title="「娱乐」", 西游记续
-https://douyu.445569.xyz/live/3113309
+https://lunbo.ottiptv.cc/douyu/3113309
 #EXTINF:-1 tvg-logo="http://emyfs.bs2cdn.yy.com/offlineIndividuationCover/5toe4v4cjArPB8vKIWoZGy.jpg?imageview/4/0/w/400/h/500/q/80" group-title="「娱乐」", 欢乐颂
 https://live.metshop.top/yy/1382851577
 #EXTINF:-1 tvg-logo="http://emyfs.bs2cdn.yy.com/MDg3ZDg3YjItNjVkZC00ZWJhLWIwZjQtMDBhMjFkOWZjYWVi.jpg?imageview/4/0/w/400/h/500/q/80" group-title="「娱乐」", 欢乐颂
@@ -336,15 +336,15 @@ https://live.metshop.top/yy/1354936177
 #EXTINF:-1 tvg-logo="http://emyfs.bs2cdn.yy.com/anchorCover/YzgxZjgwYWUtNTNjNy00MDUzLWI4NTQtYzA5MTBhZTZiOWMx.jpg?imageview/4/0/w/400/h/500/q/80" group-title="「娱乐」", 贾玲春晚小品
 https://live.metshop.top/yy/1382736720
 #EXTINF:-1 tvg-logo="https://live.yang-1989.eu.org/icons/douyu" group-title="「娱乐」", 开心麻花街
-https://douyu.445569.xyz/live/10153463
+https://lunbo.ottiptv.cc/douyu/10153463
 #EXTINF:-1 tvg-logo="https://live.yang-1989.eu.org/icons/yy" group-title="「娱乐」", 东北小品
 https://live.metshop.top/yy/29600150
 #EXTINF:-1 tvg-logo="https://live.yang-1989.eu.org/icons/yy" group-title="「娱乐」", 东北小品
 https://live.metshop.top/yy/34313906
 #EXTINF:-1 tvg-logo="https://live.yang-1989.eu.org/icons/douyu" group-title="「娱乐」", 孤独的美食家
-https://douyu.445569.xyz/live/260322
+https://lunbo.ottiptv.cc/douyu/260322
 #EXTINF:-1 tvg-logo="https://live.yang-1989.eu.org/icons/douyu" group-title="「娱乐」", 终极系列
-https://douyu.445569.xyz/live/11849873
+https://lunbo.ottiptv.cc/douyu/11849873
 #EXTINF:-1 tvg-logo="http://emyfs.bs2cdn.yy.com/anchorCover/ZTc1NmNlMzgtYzI0MC00YmIyLTgxMWYtMmM2YzE5YmM4ZDI1.jpg?imageview/4/0/w/400/h/500/q/80" group-title="「娱乐」", 来看修牛蹄
 https://live.metshop.top/yy/1382749887
 #EXTINF:-1 tvg-logo="http://emyfs.bs2cdn.yy.com/anchorCover/ODIwMzVjNGQtODA4Mi00NGY5LThhMDMtZmE2ODU1YTUxOGYz.jpg?imageview/4/0/w/400/h/500/q/80" group-title="「娱乐」", 动物世界-领略原始野性
@@ -360,25 +360,25 @@ https://live.metshop.top/huya/30080237
 #EXTINF:-1 tvg-logo="https://huyaimg.msstatic.com/avatar/1074/d5/a27f2ceed4e3069075c2125421c2e1_180_135.jpg?1726825202" group-title="「娱乐」", 泰国吃播
 https://live.metshop.top/huya/24692390
 #EXTINF:-1 tvg-logo="https://apic.douyucdn.cn/upload/avatar_v3/202303/d5faa59d9d21441ba70d2bcbc5c19b78_big.jpg" group-title="「娱乐」", 韩国吃播
-https://douyu.445569.xyz/live/11283504
+https://lunbo.ottiptv.cc/douyu/11283504
 #EXTINF:-1 tvg-logo="https://apic.douyucdn.cn/upload/avatar/face/201606/17/7ddff7b37e79dcffd9a99f95e9229c29_big.jpg" group-title="「娱乐」", 韩国吃播
-https://douyu.445569.xyz/live/692533
+https://lunbo.ottiptv.cc/douyu/692533
 #EXTINF:-1 tvg-logo="https://apic.douyucdn.cn/upload/avatar_v3/201901/e6a5f489b3544b40a21ce439fdfd03f6_big.jpg" group-title="「娱乐」", 暴走漫画
-https://douyu.445569.xyz/live/1275878
+https://lunbo.ottiptv.cc/douyu/1275878
 #EXTINF:-1 tvg-logo="https://ghproxy.net/raw.githubusercontent.com/suxuang/myIPTV/main/img/猫和老鼠.png" group-title="「动画」", 猫和老鼠
 https://live.metshop.top/huya/11352879
 #EXTINF:-1 tvg-logo="https://apic.douyucdn.cn/upload/avatar_v3/202008/2b375f18cb4e488ab5268dc0d0a478b5_big.jpg" group-title="「动画」", 海绵宝宝
-https://douyu.445569.xyz/live/3949681
+https://lunbo.ottiptv.cc/douyu/3949681
 #EXTINF:-1 tvg-logo="https://diy-assets.msstatic.com/cqhfolder/NewDefault.png" group-title="「动画」", 海绵宝宝
 https://live.metshop.top/huya/11352919
 #EXTINF:-1 tvg-logo="https://i0.hdslb.com/bfs/live-key-frame/keyframe12191515000014495324pofzaa.jpg" group-title="「动画」", 海绵宝宝
 https://lunbo.ottiptv.cc/bilibili/14495324
 #EXTINF:-1 tvg-logo="https://apic.douyucdn.cn/upload/avatar_v3/202304/ca72a1d2f56943428ef0ecdc04bfa10b_big.jpg" group-title="「动画」", 成龙历险记
-https://douyu.445569.xyz/live/2287949
+https://lunbo.ottiptv.cc/douyu/2287949
 #EXTINF:-1 tvg-logo="https://apic.douyucdn.cn/upload/avatar_v3/202304/ca72a1d2f56943428ef0ecdc04bfa10b_big.jpg" group-title="「动画」", 成龙历险记
 https://live.metshop.top/huya/11352946
 #EXTINF:-1 tvg-logo="https://apic.douyucdn.cn/upload/avatar_v3/202510/27d981f5bd0a4b0d85bb8334d7a9964a_big.jpg" group-title="「动画」", 成龙历险记
-https://douyu.445569.xyz/live/12560807
+https://lunbo.ottiptv.cc/douyu/12560807
 #EXTINF:-1 tvg-logo="https://huyaimg.msstatic.com/avatar/1086/6e/39676d88e04e209d1aa2126582fd3d_180_135.jpg?1566179946" group-title="「动画」", 蜡笔小新
 https://live.metshop.top/huya/11352970
 #EXTINF:-1 tvg-logo="https://huyaimg.msstatic.com/avatar/1086/6e/39676d88e04e209d1aa2126582fd3d_180_135.jpg?1566179946" group-title="「动画」", 蜡笔小新
