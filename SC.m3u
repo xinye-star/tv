@@ -3,8 +3,12 @@
 http://cfss.cc/cdn/yy/1352227153.flv#https://lunbo.ottiptv.cc/yy/1352227153
 #EXTINF:-1 tvg-logo="http://zonemin.bs2dl.yy.com/group16/M00/e89a347e69b44e4eb563520eedfc88eb.jpg?imageview/4/0/w/400/h/500/q/80" group-title="「娱乐」", 燕双鹰
 http://cfss.cc/cdn/yy/1354143942.flv#https://lunbo.ottiptv.cc/yy/1354143942
-#EXTINF:-1 #EXTINF:-1 tvg-logo="https://live.yang-1989.eu.org/icons/douyu" group-title="「娱乐」", 燕双鹰
+#EXTINF:-1 tvg-logo="https://live.yang-1989.eu.org/icons/douyu" group-title="「娱乐」", 燕双鹰
 https://lunbo.ottiptv.cc/douyu/11931032
+#EXTINF:-1 tvg-logo="https://live.yang-1989.eu.org/icons/douyu" group-title="「娱乐」", 燕双鹰
+https://lunbo.ottiptv.cc/douyu/5875025
+#EXTINF:-1 tvg-logo="https://live.yang-1989.eu.org/icons/douyu" group-title="「娱乐」", 燕双鹰
+https://lunbo.ottiptv.cc/douyu/3439096
 #EXTINF:-1 tvg-logo="http://emyfs.bs2cdn.yy.com/anchorCover/NTU5MzlhNGEtNGZmYi00YTBmLWFiYmYtYWVmMjRlYjNjYmFj.jpg?imageview/4/0/w/400/h/500/q/80" group-title="「娱乐」", 伪装者
 https://live.metshop.top/yy/1354936244
 #EXTINF:-1 tvg-logo="http://emyfs.bs2cdn.yy.com/anchorCover/64bf7bd8fef11f0828fa8312.jpg?imageview/4/0/w/400/h/500/q/80" group-title="「娱乐」", 伪装者
@@ -13,8 +17,6 @@ https://live.metshop.top/yy/1382851593
 https://lunbo.ottiptv.cc/yy/1508456184
 #EXTINF:-1 tvg-logo="https://mobilelivephoto.bs2dl.yy.com/group16/M00/4d21cf49a81f4eccb51a31c4c9142295.jpg?imageview/4/0/w/400/h/500/q/80" group-title="「娱乐」", 火凤凰
 https://lunbo.ottiptv.cc/yy/1463088777
-#EXTINF:-1 tvg-logo="https://live.yang-1989.eu.org/icons/douyu" group-title="「娱乐」", 子弹上膛+利刃
-https://lunbo.ottiptv.cc/douyu/1274132
 #EXTINF:-1 tvg-logo="https://live.yang-1989.eu.org/icons/huya" group-title="「娱乐」", 利刃出鞘
 https://live.metshop.top/huya/21241783
 #EXTINF:-1 tvg-logo="https://live.yang-1989.eu.org/icons/yy" group-title="「娱乐」", 利刃出鞘
@@ -69,8 +71,10 @@ https://live.metshop.top/yy/1382736885
 https://live.metshop.top/yy/1382736716
 #EXTINF:-1 tvg-logo="http://emyfs.bs2cdn.yy.com/offlineIndividuationCover/5KbhJWyaLtHKtGmrCJzcps.jpg?imageview/4/0/w/400/h/500/q/80" group-title="「娱乐」", 地下交通站
 https://live.metshop.top/yy/1382736795
-#EXTINF:-1 tvg-logo="https://mobilelivephoto.bs2dl.yy.com/group16/M00/6744133e443c4ba498669130cba46fca.jpg?imageview/4/0/w/400/h/500/q/80" group-title="「娱乐」", 地下交通站
-https://lunbo.ottiptv.cc/yy/1352227227
+#EXTINF:-1 tvg-logo="https://live.yang-1989.eu.org/icons/douyu" group-title="「娱乐」", 地下交通站
+https://lunbo.ottiptv.cc/douyu/299854
+#EXTINF:-1 tvg-logo="https://live.yang-1989.eu.org/icons/yy" group-title="「娱乐」", 地下交通站
+https://lunbo.ottiptv.cc/yy/1353428972
 #EXTINF:-1 tvg-logo="http://emyfs.bs2cdn.yy.com/offlineIndividuationCover/2IRfj84bgw8j1EsBr00vaK.jpg?imageview/4/0/w/400/h/500/q/80" group-title="「娱乐」", 二号交通站
 https://live.metshop.top/yy/1382851582
 #EXTINF:-1 tvg-logo="http://emyfs.bs2cdn.yy.com/offlineIndividuationCover/2ry42aGnzFEIIRPHFRmnfA.jpg?imageview/4/0/w/400/h/500/q/80" group-title="「娱乐」", 二号交通站
@@ -101,7 +105,9 @@ https://lunbo.ottiptv.cc/yy/1351505899
 https://live.metshop.top/huya/11352872
 #EXTINF:-1 tvg-logo="https://live.yang-1989.eu.org/icons/huya" group-title="「娱乐」", 家有儿女
 http://cfss.cc/cdn/huya/30523326.flv#https://lunbo.ottiptv.cc/huya/30523326
-#EXTINF:-1 #EXTINF:-1 tvg-logo="https://live.yang-1989.eu.org/icons/huya" group-title="「娱乐」", 快乐星球
+#EXTINF:-1 tvg-logo="https://live.yang-1989.eu.org/icons/douyu" group-title="「娱乐」", 家有儿女
+https://lunbo.ottiptv.cc/douyu/11851549
+#EXTINF:-1 tvg-logo="https://live.yang-1989.eu.org/icons/huya" group-title="「娱乐」", 快乐星球
 https://live.metshop.top/huya/21059600
 #EXTINF:-1 tvg-logo="http://emyfs.bs2cdn.yy.com/offlineIndividuationCover/5NSysu69Vqi3g0IIWQoIQg.jpg?imageview/4/0/w/400/h/500/q/80" group-title="「娱乐」", 新白娘子传奇
 https://lunbo.ottiptv.cc/yy/1354930969
@@ -109,7 +115,7 @@ https://lunbo.ottiptv.cc/yy/1354930969
 https://lunbo.ottiptv.cc/yy/1354490667
 #EXTINF:-1 tvg-logo="http://emyfs.bs2cdn.yy.com/Y2RiYTJhNmMtMzEzNC00N2M4LTlmN2YtODNiY2MzNzRiMWRj.png?imageview/4/0/w/400/h/500/q/80" group-title="「娱乐」" ,仙剑奇侠传
 https://live.metshop.top/yy/1382749903
-#EXTINF:-1 #EXTINF:-1 tvg-logo="https://live.yang-1989.eu.org/icons/huya" group-title="「娱乐」", 白蛇传
+#EXTINF:-1 tvg-logo="https://live.yang-1989.eu.org/icons/huya" group-title="「娱乐」", 白蛇传
 https://live.metshop.top/huya/21241798
 #EXTINF:-1 tvg-logo="https://live.yang-1989.eu.org/icons/huya" group-title="「娱乐」", 济公
 http://cfss.cc/cdn/huya/29982613.flv
@@ -125,7 +131,7 @@ https://live.metshop.top/yy/1354931631
 https://live.metshop.top/yy/1382735553
 #EXTINF:-1 tvg-logo="http://emyfs.bs2cdn.yy.com/offlineIndividuationCover/64nS9eG5N06LpbzJ7XT7Uh.jpg?imageview/4/0/w/400/h/500/q/80" group-title="「娱乐」", 聊斋志异
 https://live.metshop.top/yy/1382736975
-#EXTINF:-1 #EXTINF:-1 tvg-logo="https://live.yang-1989.eu.org/icons/huya" group-title="「娱乐」", 小李飞刀
+#EXTINF:-1 tvg-logo="https://live.yang-1989.eu.org/icons/huya" group-title="「娱乐」", 小李飞刀
 https://live.metshop.top/huya/11342417
 #EXTINF:-1 tvg-logo="http://emyfs.bs2cdn.yy.com/anchorCover/6bKOZh9XAiiO9Tkbn0KIZe.jpg?imageview/4/0/w/400/h/500/q/80" group-title="「娱乐」", 无双花木兰
 https://live.metshop.top/yy/1382749917
@@ -135,8 +141,10 @@ https://live.metshop.top/huya/30080248
 http://cfss.cc/cdn/huya/11342418.flv
 #EXTINF:-1 tvg-logo="http://emyfs.bs2cdn.yy.com/offlineIndividuationCover/2V9b1FB1iuwm7QeOOW2X8T.jpg?imageview/4/0/w/400/h/500/q/80" group-title="「娱乐」", 康熙微服私访记
 https://lunbo.ottiptv.cc/yy/1352811698
-#EXTINF:-1 #EXTINF:-1 tvg-logo="https://live.yang-1989.eu.org/icons/huya" group-title="「娱乐」", 还珠格格
+#EXTINF:-1 tvg-logo="https://live.yang-1989.eu.org/icons/huya" group-title="「娱乐」", 还珠格格
 http://cfss.cc/cdn/huya/30080241.flv
+#EXTINF:-1 tvg-logo="https://live.yang-1989.eu.org/icons/huya" group-title="「娱乐」", 95版武则天
+https://lunbo.ottiptv.cc/huya/20969136
 #EXTINF:-1 tvg-logo="http://emyfs.bs2cdn.yy.com/MzMwMGVjZjktOTUwMC00MDQ1LWJlYjYtMDFiNzNhNWE0OTc2.jpg?imageview/4/0/w/400/h/500/q/80" group-title="「娱乐」", 神探狄仁杰
 https://live.metshop.top/yy/1354930934
 #EXTINF:-1 tvg-logo="http://emyfs.bs2cdn.yy.com/offlineIndividuationCover/3k78gBGCRJzVWRiZyICmpV.png?imageview/4/0/w/400/h/500/q/80" group-title="「娱乐」", 神探狄仁杰
@@ -149,6 +157,8 @@ https://live.metshop.top/yy/1382749900
 http://cfss.cc/cdn/yy/1382851591.flv#https://lunbo.ottiptv.cc/yy/1382851591
 #EXTINF:-1 tvg-logo="https://live.yang-1989.eu.org/icons/huya" group-title="「娱乐」", 寻秦记-穿越剧
 https://live.metshop.top/huya/30080146
+#EXTINF:-1 tvg-logo="https://live.yang-1989.eu.org/icons/huya" group-title="「娱乐」", 庆余年
+https://lunbo.ottiptv.cc/huya/11352960
 #EXTINF:-1 tvg-logo="https://live.yang-1989.eu.org/icons/huya" group-title="「娱乐」", 都挺好
 https://live.metshop.top/huya/21059594
 #EXTINF:-1 tvg-logo="https://live.yang-1989.eu.org/icons/huya" group-title="「娱乐」", 都挺好
@@ -163,13 +173,13 @@ http://cfss.cc/cdn/yy/1354806550.flv#https://lunbo.ottiptv.cc/yy/1354806550
 https://live.metshop.top/yy/1354936131
 #EXTINF:-1 tvg-logo="https://mobilelivephoto.bs2dl.yy.com/group16/M00/46713d9c45b646fda1428608e16dc033.jpg?imageview/4/0/w/400/h/500/q/80" group-title="「娱乐」", 狂飙
 http://cfss.cc/cdn/yy/1382626335.flv#https://lunbo.ottiptv.cc/yy/1382626335
-#EXTINF:-1 #EXTINF:-1 tvg-logo="https://live.yang-1989.eu.org/icons/huya" group-title="「娱乐」", 扫黑风暴
+#EXTINF:-1 tvg-logo="https://live.yang-1989.eu.org/icons/huya" group-title="「娱乐」", 扫黑风暴
 https://live.metshop.top/huya/11342404
-#EXTINF:-1 #EXTINF:-1 tvg-logo="https://live.yang-1989.eu.org/icons/huya" group-title="「娱乐」", 猎罪图鉴
+#EXTINF:-1 tvg-logo="https://live.yang-1989.eu.org/icons/huya" group-title="「娱乐」", 猎罪图鉴
 https://live.metshop.top/huya/11601962
 #EXTINF:-1 tvg-logo="http://emyfs.bs2cdn.yy.com/offlineIndividuationCover/4xeVmfyb5tHlyVUZePA62b.jpg?imageview/4/0/w/400/h/500/q/80" group-title="「娱乐」", 小欢喜
 https://live.metshop.top/yy/1382737888
-#EXTINF:-1 #EXTINF:-1 tvg-logo="https://live.yang-1989.eu.org/icons/huya" group-title="「娱乐」", 小别离
+#EXTINF:-1 tvg-logo="https://live.yang-1989.eu.org/icons/huya" group-title="「娱乐」", 小别离
 https://live.metshop.top/huya/29465848
 #EXTINF:-1 tvg-logo="https://diy-assets.msstatic.com/cqhfolder/NewDefault.png" group-title="「娱乐」", 麻辣女兵
 https://live.metshop.top/huya/21241844
@@ -221,7 +231,7 @@ https://live.metshop.top/yy/1382736892
 https://live.metshop.top/yy/1382745110
 #EXTINF:-1 tvg-logo="https://live.yang-1989.eu.org/icons/huya" group-title="「娱乐」", 谈判专家
 https://live.metshop.top/huya/23863833
-#EXTINF:-1 #EXTINF:-1 tvg-logo="https://live.yang-1989.eu.org/icons/yy" group-title="「娱乐」", 叛逃
+#EXTINF:-1 tvg-logo="https://live.yang-1989.eu.org/icons/yy" group-title="「娱乐」", 叛逃
 https://lunbo.ottiptv.cc/yy/1350670730
 #EXTINF:-1 tvg-logo="https://live.yang-1989.eu.org/icons/yy" group-title="「娱乐」", 迷网-警匪悬疑港剧
 https://live.metshop.top/yy/1354888747
@@ -273,6 +283,10 @@ https://live.metshop.top/yy/1383546866
 https://live.metshop.top/yy/1382741638
 #EXTINF:-1 tvg-logo="http://emyfs.bs2cdn.yy.com/anchorCover/MDYwYTRmY2MtYzIwZi00MzJmLTlkYmYtMjZjZjhmYmZlYjg5.jpg?imageview/4/0/w/400/h/500/q/80" group-title="「娱乐」", 渴望
 https://live.metshop.top/yy/1354930963
+#EXTINF:-1 tvg-logo="https://live.yang-1989.eu.org/icons/huya" group-title="「娱乐」", 希望的田野
+https://lunbo.ottiptv.cc/huya/21241831
+#EXTINF:-1 tvg-logo="https://live.yang-1989.eu.org/icons/huya" group-title="「娱乐」", 东北一家人
+https://lunbo.ottiptv.cc/huya/21059634
 #EXTINF:-1 tvg-logo="http://emyfs.bs2cdn.yy.com/anchorCover/654ca7d942c73a743684c331.jpg?imageview/4/0/w/400/h/500/q/80" group-title="「娱乐」", 长征-永远的经典
 https://live.metshop.top/yy/1354930204
 #EXTINF:-1 tvg-logo="http://emyfs.bs2cdn.yy.com/offlineIndividuationCover/52yZUifoDdta1I3Cmz5f7V.jpg?imageview/4/0/w/400/h/500/q/80" group-title="「娱乐」", 大进军全集
@@ -305,11 +319,13 @@ https://live.metshop.top/yy/1382736911
 https://live.metshop.top/yy/1382749892
 #EXTINF:-1 tvg-logo="http://emyfs.bs2cdn.yy.com/anchorCover/5qRy6nLC9ZGPLOEHod7mm0.jpg?imageview/4/0/w/400/h/500/q/80" group-title="「娱乐」", 阿凡达
 https://live.metshop.top/yy/1382735577
-#EXTINF:-1 tvg-logo="http://emyfs.bs2cdn.yy.com/anchorCover/ZTlhOWU1YjMtMjhjYS00YjFiLWEwMWItN2M3NDkzOGU3YzRl.jpg?imageview/4/0/w/400/h/500/q/80" group-title="「娱乐」", 毒液：致命守护者
+#EXTINF:-1 tvg-logo="http://emyfs.bs2cdn.yy.com/anchorCover/ZTlhOWU1YjMtMjhjYS00YjFiLWEwMWItN2M3NDkzOGU3YzRl.jpg?imageview/4/0/w/400/h/500/q/80" group-title="「娱乐」", 毒液
 https://live.metshop.top/yy/1382745095
+#EXTINF:-1 tvg-logo="https://live.yang-1989.eu.org/icons/huya" group-title="「娱乐」", 毒液
+https://lunbo.ottiptv.cc/huya/29982604
 #EXTINF:-1 tvg-logo="http://emyfs.bs2cdn.yy.com/anchorCover/ZjM5Y2E3ZjQtNmU1Zi00OTA3LThjODctYTNiYzgxNDg0NDVj.jpg?imageview/4/0/w/400/h/500/q/80" group-title="「娱乐」", 哈利波特
 https://live.metshop.top/yy/1382745105
-#EXTINF:-1 #EXTINF:-1 tvg-logo="https://live.yang-1989.eu.org/icons/huya" group-title="「娱乐」", 哈利波特
+#EXTINF:-1 tvg-logo="https://live.yang-1989.eu.org/icons/huya" group-title="「娱乐」", 哈利波特
 https://live.metshop.top/huya/29982669
 #EXTINF:-1 tvg-logo="http://emyfs.bs2cdn.yy.com/offlineIndividuationCover/qaLxLEd36P3fVzW19QMRN.jpg?imageview/4/0/w/400/h/500/q/80" group-title="「娱乐」", 机械战警1-3
 https://live.metshop.top/yy/1382736854
@@ -319,10 +335,14 @@ https://live.metshop.top/yy/1354936167
 https://live.metshop.top/yy/1354930936
 #EXTINF:-1 tvg-logo="http://emyfs.bs2cdn.yy.com/Mjc5OWNjNzItYzE0OC00ZWY0LWJhNmUtNmY3N2I5ZDg1ZjMx.jpg?imageview/4/0/w/400/h/500/q/80" group-title="「娱乐」", 漫威系列
 https://live.metshop.top/yy/1354930233
-#EXTINF:-1 #EXTINF:-1 tvg-logo="https://live.yang-1989.eu.org/icons/huya" group-title="「娱乐」", 超级英雄
+#EXTINF:-1 tvg-logo="https://live.yang-1989.eu.org/icons/huya" group-title="「娱乐」", 超级英雄
 https://live.metshop.top/huya/20969137
 #EXTINF:-1 tvg-logo="http://emyfs.bs2cdn.yy.com/MTUxMjE1YjktMzI0YS00YzQwLWIxOTgtYTA3ZmI5ZGYwZmQz.jpg?imageview/4/0/w/400/h/500/q/80" group-title="「娱乐」", 超级英雄
 http://cfss.cc/cdn/yy/1382745091.flv#https://lunbo.ottiptv.cc/yy/1382745091
+#EXTINF:-1 tvg-logo="https://live.yang-1989.eu.org/icons/huya" group-title="「娱乐」", 超级英雄
+https://lunbo.ottiptv.cc/huya/20969137
+#EXTINF:-1 tvg-logo="https://live.yang-1989.eu.org/icons/huya" group-title="「娱乐」", 超级英雄
+https://lunbo.ottiptv.cc/huya/11352950
 #EXTINF:-1 tvg-logo="https://live.yang-1989.eu.org/icons/huya" group-title="「娱乐」", 阴阳路系列
 https://live.metshop.top/huya/27318871
 #EXTINF:-1 tvg-logo="http://emyfs.bs2cdn.yy.com/N2E5YTk3M2EtZDQxZS00MDVkLWJjYmItMzM2OTdmZTVjMWE5.jpg?imageview/4/0/w/400/h/500/q/80" group-title="「娱乐」", 爆笑小品大合集
@@ -345,6 +365,8 @@ https://live.metshop.top/yy/34313906
 https://lunbo.ottiptv.cc/douyu/260322
 #EXTINF:-1 tvg-logo="https://live.yang-1989.eu.org/icons/douyu" group-title="「娱乐」", 终极系列
 https://lunbo.ottiptv.cc/douyu/11849873
+#EXTINF:-1 tvg-logo="https://live.yang-1989.eu.org/icons/huya" group-title="「娱乐」", 终极系列
+https://lunbo.ottiptv.cc/huya/21059610
 #EXTINF:-1 tvg-logo="http://emyfs.bs2cdn.yy.com/anchorCover/ZTc1NmNlMzgtYzI0MC00YmIyLTgxMWYtMmM2YzE5YmM4ZDI1.jpg?imageview/4/0/w/400/h/500/q/80" group-title="「娱乐」", 来看修牛蹄
 https://live.metshop.top/yy/1382749887
 #EXTINF:-1 tvg-logo="http://emyfs.bs2cdn.yy.com/anchorCover/ODIwMzVjNGQtODA4Mi00NGY5LThhMDMtZmE2ODU1YTUxOGYz.jpg?imageview/4/0/w/400/h/500/q/80" group-title="「娱乐」", 动物世界-领略原始野性
@@ -383,7 +405,7 @@ https://lunbo.ottiptv.cc/douyu/12560807
 https://live.metshop.top/huya/11352970
 #EXTINF:-1 tvg-logo="https://huyaimg.msstatic.com/avatar/1086/6e/39676d88e04e209d1aa2126582fd3d_180_135.jpg?1566179946" group-title="「动画」", 蜡笔小新
 https://live.metshop.top/huya/30527430
-#EXTINF:-1 #EXTINF:-1 tvg-logo="https://live.yang-1989.eu.org/icons/huya" group-title="「动画」", 蜡笔小新
+#EXTINF:-1 tvg-logo="https://live.yang-1989.eu.org/icons/huya" group-title="「动画」", 蜡笔小新
 https://live.metshop.top/huya/30362138
 #EXTINF:-1 tvg-logo="https://ghproxy.net/raw.githubusercontent.com/suxuang/myIPTV/main/img/哆啦A梦.png" group-title="「动画」", 哆啦A梦
 https://live.metshop.top/huya/11601963
@@ -1233,387 +1255,387 @@ http://mg.cttv.vip/629942219
 #EXTINF:-1 group-title="「央卫」", 经典动画
 http://175.24.134.198:1234/629942219
 
-#EXTINF:-1 tvg-name="CCTV1" group-title="「央卫」", ,CCTV1
+#EXTINF:-1 tvg-name="CCTV1" group-title="「央卫」", CCTV1
 http://ottrrs.hl.chinamobile.com/PLTV/88888888/224/3221226016/index.m3u8
-#EXTINF:-1 tvg-name="CCTV1" group-title="「央卫」", ,CCTV1
+#EXTINF:-1 tvg-name="CCTV1" group-title="「央卫」", CCTV1
 http://ottrrs.hl.chinamobile.com/PLTV/88888888/224/3221226559/index.m3u8
-#EXTINF:-1 tvg-name="CCTV1" group-title="「央卫」", ,CCTV1
+#EXTINF:-1 tvg-name="CCTV1" group-title="「央卫」", CCTV1
 http://ottrrs.hl.chinamobile.com/PLTV/88888888/224/3221226514/index.m3u8
-#EXTINF:-1 tvg-name="CCTV2" group-title="「央卫」", ,CCTV2
+#EXTINF:-1 tvg-name="CCTV2" group-title="「央卫」", CCTV2
 http://ottrrs.hl.chinamobile.com/PLTV/88888888/224/3221226540/index.m3u8
-#EXTINF:-1 tvg-name="CCTV2" group-title="「央卫」", ,CCTV2
+#EXTINF:-1 tvg-name="CCTV2" group-title="「央卫」", CCTV2
 http://ottrrs.hl.chinamobile.com/PLTV/88888888/224/3221225588/index.m3u8
-#EXTINF:-1 tvg-name="CCTV3" group-title="「央卫」", ,CCTV3
+#EXTINF:-1 tvg-name="CCTV3" group-title="「央卫」", CCTV3
 http://ottrrs.hl.chinamobile.com/PLTV/88888888/224/3221226021/index.m3u8
-#EXTINF:-1 tvg-name="CCTV4" group-title="「央卫」", ,CCTV4
+#EXTINF:-1 tvg-name="CCTV4" group-title="「央卫」", CCTV4
 http://ottrrs.hl.chinamobile.com/PLTV/88888888/224/3221226428/index.m3u8
-#EXTINF:-1 tvg-name="CCTV4" group-title="「央卫」", ,CCTV4
+#EXTINF:-1 tvg-name="CCTV4" group-title="「央卫」", CCTV4
 http://ottrrs.hl.chinamobile.com/PLTV/88888888/224/3221226007/index.m3u8
-#EXTINF:-1 tvg-name="CCTV5" group-title="「央卫」", ,CCTV5
+#EXTINF:-1 tvg-name="CCTV5" group-title="「央卫」", CCTV5
 http://ottrrs.hl.chinamobile.com/PLTV/88888888/224/3221226019/index.m3u8
-#EXTINF:-1 tvg-name="CCTV5+" group-title="「央卫」", ,CCTV5+
+#EXTINF:-1 tvg-name="CCTV5+" group-title="「央卫」", CCTV5+
 http://ottrrs.hl.chinamobile.com/PLTV/88888888/224/3221225603/index.m3u8
-#EXTINF:-1 tvg-name="CCTV6" group-title="「央卫」", ,CCTV6
+#EXTINF:-1 tvg-name="CCTV6" group-title="「央卫」", CCTV6
 http://ottrrs.hl.chinamobile.com/PLTV/88888888/224/3221226010/index.m3u8
-#EXTINF:-1 tvg-name="CCTV7" group-title="「央卫」", ,CCTV7
+#EXTINF:-1 tvg-name="CCTV7" group-title="「央卫」", CCTV7
 http://ottrrs.hl.chinamobile.com/PLTV/88888888/224/3221225733/index.m3u8
-#EXTINF:-1 tvg-name="CCTV8" group-title="「央卫」", ,CCTV8
+#EXTINF:-1 tvg-name="CCTV8" group-title="「央卫」", CCTV8
 http://ottrrs.hl.chinamobile.com/PLTV/88888888/224/3221226008/index.m3u8
-#EXTINF:-1 tvg-name="CCTV9" group-title="「央卫」", ,CCTV9
+#EXTINF:-1 tvg-name="CCTV9" group-title="「央卫」", CCTV9
 http://ottrrs.hl.chinamobile.com/PLTV/88888888/224/3221225734/index.m3u8
-#EXTINF:-1 tvg-name="CCTV10" group-title="「央卫」", ,CCTV10
+#EXTINF:-1 tvg-name="CCTV10" group-title="「央卫」", CCTV10
 http://ottrrs.hl.chinamobile.com/PLTV/88888888/224/3221225730/index.m3u8
-#EXTINF:-1 tvg-name="CCTV10" group-title="「央卫」", ,CCTV10
+#EXTINF:-1 tvg-name="CCTV10" group-title="「央卫」", CCTV10
 http://ottrrs.hl.chinamobile.com/PLTV/88888888/224/3221226473/index.m3u8
-#EXTINF:-1 tvg-name="CCTV11" group-title="「央卫」", ,CCTV11
+#EXTINF:-1 tvg-name="CCTV11" group-title="「央卫」", CCTV11
 http://ottrrs.hl.chinamobile.com/PLTV/88888888/224/3221226565/index.m3u8
-#EXTINF:-1 tvg-name="CCTV11" group-title="「央卫」", ,CCTV11
+#EXTINF:-1 tvg-name="CCTV11" group-title="「央卫」", CCTV11
 http://ottrrs.hl.chinamobile.com/PLTV/88888888/224/3221225597/index.m3u8
-#EXTINF:-1 tvg-name="CCTV12" group-title="「央卫」", ,CCTV12
+#EXTINF:-1 tvg-name="CCTV12" group-title="「央卫」", CCTV12
 http://ottrrs.hl.chinamobile.com/PLTV/88888888/224/3221225731/index.m3u8
-#EXTINF:-1 tvg-name="CCTV12" group-title="「央卫」", ,CCTV12
+#EXTINF:-1 tvg-name="CCTV12" group-title="「央卫」", CCTV12
 http://ottrrs.hl.chinamobile.com/PLTV/88888888/224/3221226568/index.m3u8
-#EXTINF:-1 tvg-name="CCTV13" group-title="「央卫」", ,CCTV13
+#EXTINF:-1 tvg-name="CCTV13" group-title="「央卫」", CCTV13
 http://ottrrs.hl.chinamobile.com/PLTV/88888888/224/3221226537/index.m3u8
-#EXTINF:-1 tvg-name="CCTV13" group-title="「央卫」", ,CCTV13
+#EXTINF:-1 tvg-name="CCTV13" group-title="「央卫」", CCTV13
 http://ottrrs.hl.chinamobile.com/PLTV/88888888/224/3221226571/index.m3u8
-#EXTINF:-1 tvg-name="CCTV13" group-title="「央卫」", ,CCTV13
+#EXTINF:-1 tvg-name="CCTV13" group-title="「央卫」", CCTV13
 http://ottrrs.hl.chinamobile.com/PLTV/88888888/224/3221226011/index.m3u8
-#EXTINF:-1 tvg-name="CCTV14" group-title="「央卫」", ,CCTV14
+#EXTINF:-1 tvg-name="CCTV14" group-title="「央卫」", CCTV14
 http://ottrrs.hl.chinamobile.com/PLTV/88888888/224/3221225732/index.m3u8
-#EXTINF:-1 tvg-name="CCTV14" group-title="「央卫」", ,CCTV14
+#EXTINF:-1 tvg-name="CCTV14" group-title="「央卫」", CCTV14
 http://ottrrs.hl.chinamobile.com/PLTV/88888888/224/3221226591/index.m3u8
-#EXTINF:-1 tvg-name="CCTV15" group-title="「央卫」", ,CCTV15
+#EXTINF:-1 tvg-name="CCTV15" group-title="「央卫」", CCTV15
 http://ottrrs.hl.chinamobile.com/PLTV/88888888/224/3221226476/index.m3u8
-#EXTINF:-1 tvg-name="CCTV15" group-title="「央卫」", ,CCTV15
+#EXTINF:-1 tvg-name="CCTV15" group-title="「央卫」", CCTV15
 http://ottrrs.hl.chinamobile.com/PLTV/88888888/224/3221225601/index.m3u8
-#EXTINF:-1 tvg-name="CCTV16" group-title="「央卫」", ,CCTV16
+#EXTINF:-1 tvg-name="CCTV16" group-title="「央卫」", CCTV16
 http://ottrrs.hl.chinamobile.com/PLTV/88888888/224/3221226100/index.m3u8
-#EXTINF:-1 tvg-name="CCTV17" group-title="「央卫」", ,CCTV17
+#EXTINF:-1 tvg-name="CCTV17" group-title="「央卫」", CCTV17
 http://ottrrs.hl.chinamobile.com/PLTV/88888888/224/3221225765/index.m3u8
-#EXTINF:-1 tvg-name="CETV1" group-title="「央卫」", ,CETV1
+#EXTINF:-1 tvg-name="CETV1" group-title="「央卫」", CETV1
 http://ottrrs.hl.chinamobile.com/PLTV/88888888/224/3221225652/index.m3u8
-#EXTINF:-1 tvg-name="CETV2" group-title="「央卫」", ,CETV2
+#EXTINF:-1 tvg-name="CETV2" group-title="「央卫」", CETV2
 http://ottrrs.hl.chinamobile.com/PLTV/88888888/224/3221226425/index.m3u8
-#EXTINF:-1 tvg-name="CETV4" group-title="「央卫」", ,CETV4
+#EXTINF:-1 tvg-name="CETV4" group-title="「央卫」", CETV4
 http://ottrrs.hl.chinamobile.com/PLTV/88888888/224/3221225783/index.m3u8
-#EXTINF:-1 tvg-name="CGTN英语" group-title="「央卫」", ,CGTN英语
+#EXTINF:-1 tvg-name="CGTN英语" group-title="「央卫」", CGTN英语
 http://ottrrs.hl.chinamobile.com/PLTV/88888888/224/3221225604/index.m3u8
-#EXTINF:-1 tvg-name="CGTN西语" group-title="「央卫」", ,CGTN西语
+#EXTINF:-1 tvg-name="CGTN西语" group-title="「央卫」", CGTN西语
 http://ottrrs.hl.chinamobile.com/PLTV/88888888/224/3221226431/index.m3u8
-#EXTINF:-1 tvg-name="CGTN俄语" group-title="「央卫」", ,CGTN俄语
+#EXTINF:-1 tvg-name="CGTN俄语" group-title="「央卫」", CGTN俄语
 http://ottrrs.hl.chinamobile.com/PLTV/88888888/224/3221226543/index.m3u8
-#EXTINF:-1 tvg-name="CGTN法语" group-title="「央卫」", ,CGTN法语
+#EXTINF:-1 tvg-name="CGTN法语" group-title="「央卫」", CGTN法语
 http://ottrrs.hl.chinamobile.com/PLTV/88888888/224/3221226520/index.m3u8
-#EXTINF:-1 tvg-name="CGTN阿语" group-title="「央卫」", ,CGTN阿语
+#EXTINF:-1 tvg-name="CGTN阿语" group-title="「央卫」", CGTN阿语
 http://ottrrs.hl.chinamobile.com/PLTV/88888888/224/3221226517/index.m3u8
-#EXTINF:-1 tvg-name="CGTN纪录" group-title="「央卫」", ,CGTN纪录
+#EXTINF:-1 tvg-name="CGTN纪录" group-title="「央卫」", CGTN纪录
 http://ottrrs.hl.chinamobile.com/PLTV/88888888/224/3221225602/index.m3u8
-#EXTINF:-1 tvg-name="CGTN纪录" group-title="「央卫」", ,CGTN纪录
+#EXTINF:-1 tvg-name="CGTN纪录" group-title="「央卫」", CGTN纪录
 https://livedoc.cgtn.com/500d/prog_index.m3u8
-#EXTINF:-1 tvg-name="CGTN俄语" group-title="「央卫」", ,CGTN俄语
+#EXTINF:-1 tvg-name="CGTN俄语" group-title="「央卫」", CGTN俄语
 https://liveru.cgtn.com/1000r/prog_index.m3u8
-#EXTINF:-1 tvg-name="CGTN法语" group-title="「央卫」", ,CGTN法语
+#EXTINF:-1 tvg-name="CGTN法语" group-title="「央卫」", CGTN法语
 https://livefr.cgtn.com/1000f/prog_index.m3u8
-#EXTINF:-1 tvg-name="CGTN西语" group-title="「央卫」", ,CGTN西语
+#EXTINF:-1 tvg-name="CGTN西语" group-title="「央卫」", CGTN西语
 https://livees.cgtn.com/1000e/prog_index.m3u8
-#EXTINF:-1 tvg-name="CGTN阿语" group-title="「央卫」", ,CGTN阿语
+#EXTINF:-1 tvg-name="CGTN阿语" group-title="「央卫」", CGTN阿语
 https://livear.cgtn.com/1000a/prog_index.m3u8
-#EXTINF:-1 tvg-name="CCTV5+" group-title="「央卫」", ,CCTV5+
+#EXTINF:-1 tvg-name="CCTV5+" group-title="「央卫」", CCTV5+
 http://39.134.67.108/PLTV/88888888/224/3221225507/1.m3u8
-#EXTINF:-1 tvg-name="CCTV16" group-title="「央卫」", ,CCTV16
+#EXTINF:-1 tvg-name="CCTV16" group-title="「央卫」", CCTV16
 http://39.134.67.108/PLTV/88888888/224/3221225893/1.m3u8
-#EXTINF:-1 tvg-name="CCTV6" group-title="「央卫」", ,CCTV6
+#EXTINF:-1 tvg-name="CCTV6" group-title="「央卫」", CCTV6
 http://39.134.67.108/PLTV/88888888/224/3221225814/1.m3u8
-#EXTINF:-1 tvg-name="CCTV5" group-title="「央卫」", ,CCTV5
+#EXTINF:-1 tvg-name="CCTV5" group-title="「央卫」", CCTV5
 http://39.134.67.108/PLTV/88888888/224/3221225818/1.m3u8
-#EXTINF:-1 tvg-name="CCTV1" group-title="「央卫」", ,CCTV1
+#EXTINF:-1 tvg-name="CCTV1" group-title="「央卫」", CCTV1
 http://39.134.67.108/PLTV/88888888/224/3221225816/1.m3u8
-#EXTINF:-1 tvg-name="CCTV3" group-title="「央卫」", ,CCTV3
+#EXTINF:-1 tvg-name="CCTV3" group-title="「央卫」", CCTV3
 http://39.134.67.108/PLTV/88888888/224/3221225799/1.m3u8
-#EXTINF:-1 tvg-name="CCTV8" group-title="「央卫」", ,CCTV8
+#EXTINF:-1 tvg-name="CCTV8" group-title="「央卫」", CCTV8
 http://39.134.67.108/PLTV/88888888/224/3221225795/1.m3u8
-#EXTINF:-1 tvg-name="CCTV17" group-title="「央卫」", ,CCTV17
+#EXTINF:-1 tvg-name="CCTV17" group-title="「央卫」", CCTV17
 http://39.134.67.108/PLTV/88888888/224/3221225708/1.m3u8
-#EXTINF:-1 tvg-name="CCTV10" group-title="「央卫」", ,CCTV10
+#EXTINF:-1 tvg-name="CCTV10" group-title="「央卫」", CCTV10
 http://39.134.67.108/PLTV/88888888/224/3221225677/1.m3u8
-#EXTINF:-1 tvg-name="CCTV9" group-title="「央卫」", ,CCTV9
+#EXTINF:-1 tvg-name="CCTV9" group-title="「央卫」", CCTV9
 http://39.134.67.108/PLTV/88888888/224/3221225676/1.m3u8
-#EXTINF:-1 tvg-name="CCTV14" group-title="「央卫」", ,CCTV14
+#EXTINF:-1 tvg-name="CCTV14" group-title="「央卫」", CCTV14
 http://39.134.67.108/PLTV/88888888/224/3221225674/1.m3u8
-#EXTINF:-1 tvg-name="CCTV7" group-title="「央卫」", ,CCTV7
+#EXTINF:-1 tvg-name="CCTV7" group-title="「央卫」", CCTV7
 http://39.134.67.108/PLTV/88888888/224/3221225671/1.m3u8
-#EXTINF:-1 tvg-name="CCTV12" group-title="「央卫」", ,CCTV12
+#EXTINF:-1 tvg-name="CCTV12" group-title="「央卫」", CCTV12
 http://39.134.67.108/PLTV/88888888/224/3221225669/1.m3u8
-#EXTINF:-1 tvg-name="CCTV2" group-title="「央卫」", ,CCTV2
+#EXTINF:-1 tvg-name="CCTV2" group-title="「央卫」", CCTV2
 http://39.134.67.108/PLTV/88888888/224/3221225599/1.m3u8
-#EXTINF:-1 tvg-name="CCTV15" group-title="「央卫」", ,CCTV15
+#EXTINF:-1 tvg-name="CCTV15" group-title="「央卫」", CCTV15
 http://39.134.67.108/PLTV/88888888/224/3221225513/1.m3u8
-#EXTINF:-1 tvg-name="CCTV11" group-title="「央卫」", ,CCTV11
+#EXTINF:-1 tvg-name="CCTV11" group-title="「央卫」", CCTV11
 http://39.134.67.108/PLTV/88888888/224/3221225517/1.m3u8
-#EXTINF:-1 tvg-name="CCTV13" group-title="「央卫」", ,CCTV13
+#EXTINF:-1 tvg-name="CCTV13" group-title="「央卫」", CCTV13
 http://39.134.67.108/PLTV/88888888/224/3221225812/1.m3u8
-#EXTINF:-1 tvg-name="CCTV4" group-title="「央卫」", ,CCTV4
+#EXTINF:-1 tvg-name="CCTV4" group-title="「央卫」", CCTV4
 http://39.134.67.108/PLTV/88888888/224/3221225797/1.m3u8
-#EXTINF:-1 tvg-name="CETV4" group-title="「央卫」", ,CETV4
+#EXTINF:-1 tvg-name="CETV4" group-title="「央卫」", CETV4
 http://39.134.67.108/PLTV/88888888/224/3221225750/1.m3u8
-#EXTINF:-1 tvg-name="CETV1" group-title="「央卫」", ,CETV1
+#EXTINF:-1 tvg-name="CETV1" group-title="「央卫」", CETV1
 http://39.134.67.108/PLTV/88888888/224/3221225563/1.m3u8
-#EXTINF:-1 tvg-name="CGTN英语" group-title="「央卫」", ,CGTN英语
+#EXTINF:-1 tvg-name="CGTN英语" group-title="「央卫」", CGTN英语
 http://39.134.67.108/PLTV/88888888/224/3221225510/1.m3u8
-#EXTINF:-1 tvg-name="CGTN纪录" group-title="「央卫」", ,CGTN纪录
+#EXTINF:-1 tvg-name="CGTN纪录" group-title="「央卫」", CGTN纪录
 http://39.134.67.108/PLTV/88888888/224/3221225509/1.m3u8
 
-#EXTINF:-1 tvg-name="北京卫视" group-title="「央卫」", ,北京卫视
+#EXTINF:-1 tvg-name="北京卫视" group-title="「央卫」", 北京卫视
 http://ottrrs.hl.chinamobile.com/PLTV/88888888/224/3221225728/index.m3u8
-#EXTINF:-1 tvg-name="北京卫视" group-title="「央卫」", ,北京卫视
+#EXTINF:-1 tvg-name="北京卫视" group-title="「央卫」", 北京卫视
 http://ottrrs.hl.chinamobile.com/PLTV/88888888/224/3221226450/index.m3u8
-#EXTINF:-1 tvg-name="天津卫视" group-title="「央卫」", ,天津卫视
+#EXTINF:-1 tvg-name="天津卫视" group-title="「央卫」", 天津卫视
 http://ottrrs.hl.chinamobile.com/PLTV/88888888/224/3221225740/index.m3u8
-#EXTINF:-1 tvg-name="天津卫视" group-title="「央卫」", ,天津卫视
+#EXTINF:-1 tvg-name="天津卫视" group-title="「央卫」", 天津卫视
 http://ottrrs.hl.chinamobile.com/PLTV/88888888/224/3221226459/index.m3u8
-#EXTINF:-1 tvg-name="东南卫视" group-title="「央卫」", ,东南卫视
+#EXTINF:-1 tvg-name="东南卫视" group-title="「央卫」", 东南卫视
 http://ottrrs.hl.chinamobile.com/PLTV/88888888/224/3221226341/index.m3u8
-#EXTINF:-1 tvg-name="东方卫视" group-title="「央卫」", ,东方卫视
+#EXTINF:-1 tvg-name="东方卫视" group-title="「央卫」", 东方卫视
 http://ottrrs.hl.chinamobile.com/PLTV/88888888/224/3221225735/index.m3u8
-#EXTINF:-1 tvg-name="东方卫视" group-title="「央卫」", ,东方卫视
+#EXTINF:-1 tvg-name="东方卫视" group-title="「央卫」", 东方卫视
 http://ottrrs.hl.chinamobile.com/PLTV/88888888/224/3221226345/index.m3u8
-#EXTINF:-1 tvg-name="江苏卫视" group-title="「央卫」", ,江苏卫视
+#EXTINF:-1 tvg-name="江苏卫视" group-title="「央卫」", 江苏卫视
 http://ottrrs.hl.chinamobile.com/PLTV/88888888/224/3221225613/index.m3u8
-#EXTINF:-1 tvg-name="江苏卫视" group-title="「央卫」", ,江苏卫视
+#EXTINF:-1 tvg-name="江苏卫视" group-title="「央卫」", 江苏卫视
 http://ottrrs.hl.chinamobile.com/PLTV/88888888/224/3221226310/index.m3u8
-#EXTINF:-1 tvg-name="浙江卫视" group-title="「央卫」", ,浙江卫视
+#EXTINF:-1 tvg-name="浙江卫视" group-title="「央卫」", 浙江卫视
 http://ottrrs.hl.chinamobile.com/PLTV/88888888/224/3221225612/index.m3u8
-#EXTINF:-1 tvg-name="浙江卫视" group-title="「央卫」", ,浙江卫视
+#EXTINF:-1 tvg-name="浙江卫视" group-title="「央卫」", 浙江卫视
 http://ottrrs.hl.chinamobile.com/PLTV/88888888/224/3221226339/index.m3u8
-#EXTINF:-1 tvg-name="安徽卫视" group-title="「央卫」", ,安徽卫视
+#EXTINF:-1 tvg-name="安徽卫视" group-title="「央卫」", 安徽卫视
 http://ottrrs.hl.chinamobile.com/PLTV/88888888/224/3221226391/index.m3u8
-#EXTINF:-1 tvg-name="河北卫视" group-title="「央卫」", ,河北卫视
+#EXTINF:-1 tvg-name="河北卫视" group-title="「央卫」", 河北卫视
 http://ottrrs.hl.chinamobile.com/PLTV/88888888/224/3221226406/index.m3u8
-#EXTINF:-1 tvg-name="河南卫视" group-title="「央卫」", ,河南卫视
+#EXTINF:-1 tvg-name="河南卫视" group-title="「央卫」", 河南卫视
 http://ottrrs.hl.chinamobile.com/PLTV/88888888/224/3221226480/index.m3u8
-#EXTINF:-1 tvg-name="广东卫视" group-title="「央卫」", ,广东卫视
+#EXTINF:-1 tvg-name="广东卫视" group-title="「央卫」", 广东卫视
 http://ottrrs.hl.chinamobile.com/PLTV/88888888/224/3221226248/index.m3u8
-#EXTINF:-1 tvg-name="深圳卫视" group-title="「央卫」", ,深圳卫视
+#EXTINF:-1 tvg-name="深圳卫视" group-title="「央卫」", 深圳卫视
 http://ottrrs.hl.chinamobile.com/PLTV/88888888/224/3221225739/index.m3u8
-#EXTINF:-1 tvg-name="深圳卫视" group-title="「央卫」", ,深圳卫视
+#EXTINF:-1 tvg-name="深圳卫视" group-title="「央卫」", 深圳卫视
 http://ottrrs.hl.chinamobile.com/PLTV/88888888/224/3221226313/index.m3u8
-#EXTINF:-1 tvg-name="湖北卫视" group-title="「央卫」", ,湖北卫视
+#EXTINF:-1 tvg-name="湖北卫视" group-title="「央卫」", 湖北卫视
 http://ottrrs.hl.chinamobile.com/PLTV/88888888/224/3221225627/index.m3u8
-#EXTINF:-1 tvg-name="湖北卫视" group-title="「央卫」", ,湖北卫视
+#EXTINF:-1 tvg-name="湖北卫视" group-title="「央卫」", 湖北卫视
 http://ottrrs.hl.chinamobile.com/PLTV/88888888/224/3221226477/index.m3u8
-#EXTINF:-1 tvg-name="香港卫视" group-title="「央卫」", ,香港卫视
+#EXTINF:-1 tvg-name="香港卫视" group-title="「央卫」", 香港卫视
 http://zhibo.hkstv.tv/livestream/mutfysrq/playlist.m3u8
-#EXTINF:-1 tvg-name="湖南卫视" group-title="「央卫」", ,湖南卫视
+#EXTINF:-1 tvg-name="湖南卫视" group-title="「央卫」", 湖南卫视
 http://ottrrs.hl.chinamobile.com/PLTV/88888888/224/3221225610/index.m3u8
-#EXTINF:-1 tvg-name="湖南卫视" group-title="「央卫」", ,湖南卫视
+#EXTINF:-1 tvg-name="湖南卫视" group-title="「央卫」", 湖南卫视
 http://ottrrs.hl.chinamobile.com/PLTV/88888888/224/3221226307/index.m3u8
-#EXTINF:-1 tvg-name="四川卫视" group-title="「央卫」", ,四川卫视
+#EXTINF:-1 tvg-name="四川卫视" group-title="「央卫」", 四川卫视
 http://ottrrs.hl.chinamobile.com/PLTV/88888888/224/3221226338/index.m3u8
-#EXTINF:-1 tvg-name="重庆卫视" group-title="「央卫」", ,重庆卫视
+#EXTINF:-1 tvg-name="重庆卫视" group-title="「央卫」", 重庆卫视
 http://ottrrs.hl.chinamobile.com/PLTV/88888888/224/3221226409/index.m3u8
-#EXTINF:-1 tvg-name="江西卫视" group-title="「央卫」", ,江西卫视
+#EXTINF:-1 tvg-name="江西卫视" group-title="「央卫」", 江西卫视
 http://ottrrs.hl.chinamobile.com/PLTV/88888888/224/3221226344/index.m3u8
-#EXTINF:-1 tvg-name="山西卫视" group-title="「央卫」", ,山西卫视
+#EXTINF:-1 tvg-name="山西卫视" group-title="「央卫」", 山西卫视
 http://liveflash.sxrtv.com/live/sxwshd.m3u8?sub_m3u8=true&edge_slice=true
-#EXTINF:-1 tvg-name="山东卫视" group-title="「央卫」", ,山东卫视
+#EXTINF:-1 tvg-name="山东卫视" group-title="「央卫」", 山东卫视
 http://ottrrs.hl.chinamobile.com/PLTV/88888888/224/3221226456/index.m3u8
-#EXTINF:-1 tvg-name="贵州卫视" group-title="「央卫」", ,贵州卫视
+#EXTINF:-1 tvg-name="贵州卫视" group-title="「央卫」", 贵州卫视
 http://ottrrs.hl.chinamobile.com/PLTV/88888888/224/3221226474/index.m3u8
-#EXTINF:-1 tvg-name="海南卫视" group-title="「央卫」", ,海南卫视
+#EXTINF:-1 tvg-name="海南卫视" group-title="「央卫」", 海南卫视
 http://ottrrs.hl.chinamobile.com/PLTV/88888888/224/3221226465/index.m3u8
-#EXTINF:-1 tvg-name="宁夏卫视" group-title="「央卫」", ,宁夏卫视
+#EXTINF:-1 tvg-name="宁夏卫视" group-title="「央卫」", 宁夏卫视
 http://ottrrs.hl.chinamobile.com/PLTV/88888888/224/3221225632/index.m3u8
-#EXTINF:-1 tvg-name="宁夏卫视" group-title="「央卫」", ,宁夏卫视
+#EXTINF:-1 tvg-name="宁夏卫视" group-title="「央卫」", 宁夏卫视
 http://ottrrs.hl.chinamobile.com/PLTV/88888888/224/3221226454/index.m3u8
-#EXTINF:-1 tvg-name="陕西卫视" group-title="「央卫」", ,陕西卫视
+#EXTINF:-1 tvg-name="陕西卫视" group-title="「央卫」", 陕西卫视
 http://ottrrs.hl.chinamobile.com/PLTV/88888888/224/3221226457/index.m3u8
-#EXTINF:-1 tvg-name="吉林卫视" group-title="「央卫」", ,吉林卫视
+#EXTINF:-1 tvg-name="吉林卫视" group-title="「央卫」", 吉林卫视
 http://ottrrs.hl.chinamobile.com/PLTV/88888888/224/3221226397/index.m3u8
-#EXTINF:-1 tvg-name="辽宁卫视" group-title="「央卫」", ,辽宁卫视
+#EXTINF:-1 tvg-name="辽宁卫视" group-title="「央卫」", 辽宁卫视
 http://ottrrs.hl.chinamobile.com/PLTV/88888888/224/3221226546/index.m3u8
-#EXTINF:-1 tvg-name="西藏卫视" group-title="「央卫」", ,西藏卫视
+#EXTINF:-1 tvg-name="西藏卫视" group-title="「央卫」", 西藏卫视
 http://ottrrs.hl.chinamobile.com/PLTV/88888888/224/3221225638/index.m3u8
-#EXTINF:-1 tvg-name="西藏卫视" group-title="「央卫」", ,西藏卫视
+#EXTINF:-1 tvg-name="西藏卫视" group-title="「央卫」", 西藏卫视
 http://ottrrs.hl.chinamobile.com/PLTV/88888888/224/3221226433/index.m3u8
-#EXTINF:-1 tvg-name="内蒙古卫视" group-title="「央卫」", ,内蒙古卫视
+#EXTINF:-1 tvg-name="内蒙古卫视" group-title="「央卫」", 内蒙古卫视
 http://ottrrs.hl.chinamobile.com/PLTV/88888888/224/3221225634/index.m3u8
-#EXTINF:-1 tvg-name="内蒙古卫视" group-title="「央卫」", ,内蒙古卫视
+#EXTINF:-1 tvg-name="内蒙古卫视" group-title="「央卫」", 内蒙古卫视
 http://ottrrs.hl.chinamobile.com/PLTV/88888888/224/3221226389/index.m3u8
-#EXTINF:-1 tvg-name="黑龙江卫视" group-title="「央卫」", ,黑龙江卫视
+#EXTINF:-1 tvg-name="黑龙江卫视" group-title="「央卫」", 黑龙江卫视
 http://ottrrs.hl.chinamobile.com/PLTV/88888888/224/3221226327/index.m3u8
-#EXTINF:-1 tvg-name="黑龙江卫视" group-title="「央卫」", ,黑龙江卫视
+#EXTINF:-1 tvg-name="黑龙江卫视" group-title="「央卫」", 黑龙江卫视
 http://ottrrs.hl.chinamobile.com/PLTV/88888888/224/3221226467/index.m3u8
-#EXTINF:-1 tvg-name="黑龙江卫视" group-title="「央卫」", ,黑龙江卫视
+#EXTINF:-1 tvg-name="黑龙江卫视" group-title="「央卫」", 黑龙江卫视
 http://ottrrs.hl.chinamobile.com/PLTV/88888888/224/3221226419/index.m3u8
-#EXTINF:-1 tvg-name="黑龙江卫视" group-title="「央卫」", ,黑龙江卫视
+#EXTINF:-1 tvg-name="黑龙江卫视" group-title="「央卫」", 黑龙江卫视
 http://ottrrs.hl.chinamobile.com/PLTV/88888888/224/3221226582/index.m3u8
-#EXTINF:-1 tvg-name="黑龙江卫视" group-title="「央卫」", ,黑龙江卫视
+#EXTINF:-1 tvg-name="黑龙江卫视" group-title="「央卫」", 黑龙江卫视
 http://ottrrs.hl.chinamobile.com/PLTV/88888888/224/3221226585/index.m3u8
-#EXTINF:-1 tvg-name="黑龙江卫视" group-title="「央卫」", ,黑龙江卫视
+#EXTINF:-1 tvg-name="黑龙江卫视" group-title="「央卫」", 黑龙江卫视
 http://ottrrs.hl.chinamobile.com/PLTV/88888888/224/3221226532/index.m3u8
-#EXTINF:-1 tvg-name="黑龙江卫视" group-title="「央卫」", ,黑龙江卫视
+#EXTINF:-1 tvg-name="黑龙江卫视" group-title="「央卫」", 黑龙江卫视
 http://ottrrs.hl.chinamobile.com/PLTV/88888888/224/3221226531/index.m3u8
-#EXTINF:-1 tvg-name="黑龙江卫视" group-title="「央卫」", ,黑龙江卫视
+#EXTINF:-1 tvg-name="黑龙江卫视" group-title="「央卫」", 黑龙江卫视
 http://ottrrs.hl.chinamobile.com/PLTV/88888888/224/3221226525/index.m3u8
-#EXTINF:-1 tvg-name="辽宁卫视" group-title="「央卫」", ,辽宁卫视
+#EXTINF:-1 tvg-name="辽宁卫视" group-title="「央卫」", 辽宁卫视
 http://ottrrs.hl.chinamobile.com/PLTV/88888888/224/3221225619/index.m3u8
-#EXTINF:-1 tvg-name="重庆卫视" group-title="「央卫」", ,重庆卫视
+#EXTINF:-1 tvg-name="重庆卫视" group-title="「央卫」", 重庆卫视
 http://ottrrs.hl.chinamobile.com/PLTV/88888888/224/3221225618/index.m3u8
-#EXTINF:-1 tvg-name="东南卫视" group-title="「央卫」", ,东南卫视
+#EXTINF:-1 tvg-name="东南卫视" group-title="「央卫」", 东南卫视
 http://ottrrs.hl.chinamobile.com/PLTV/88888888/224/3221225620/index.m3u8
-#EXTINF:-1 tvg-name="广西卫视" group-title="「央卫」", ,广西卫视
+#EXTINF:-1 tvg-name="广西卫视" group-title="「央卫」", 广西卫视
 http://ottrrs.hl.chinamobile.com/PLTV/88888888/224/3221226549/index.m3u8
-#EXTINF:-1 tvg-name="黑龙江卫视" group-title="「央卫」", ,黑龙江卫视
+#EXTINF:-1 tvg-name="黑龙江卫视" group-title="「央卫」", 黑龙江卫视
 http://39.134.67.108/PLTV/88888888/224/3221225994/1.m3u8
-#EXTINF:-1 tvg-name="深圳卫视" group-title="「央卫」", ,深圳卫视
+#EXTINF:-1 tvg-name="深圳卫视" group-title="「央卫」", 深圳卫视
 http://39.134.67.108/PLTV/88888888/224/3221225943/1.m3u8
-#EXTINF:-1 tvg-name="安徽卫视" group-title="「央卫」", ,安徽卫视
+#EXTINF:-1 tvg-name="安徽卫视" group-title="「央卫」", 安徽卫视
 http://39.134.67.108/PLTV/88888888/224/3221225925/1.m3u8
-#EXTINF:-1 tvg-name="北京卫视" group-title="「央卫」", ,北京卫视
+#EXTINF:-1 tvg-name="北京卫视" group-title="「央卫」", 北京卫视
 http://39.134.67.108/PLTV/88888888/224/3221225931/1.m3u8
-#EXTINF:-1 tvg-name="江西卫视" group-title="「央卫」", ,江西卫视
+#EXTINF:-1 tvg-name="江西卫视" group-title="「央卫」", 江西卫视
 http://39.134.67.108/PLTV/88888888/224/3221225935/1.m3u8
-#EXTINF:-1 tvg-name="江苏卫视" group-title="「央卫」", ,江苏卫视
+#EXTINF:-1 tvg-name="江苏卫视" group-title="「央卫」", 江苏卫视
 http://39.134.67.108/PLTV/88888888/224/3221225938/1.m3u8
-#EXTINF:-1 tvg-name="东方卫视" group-title="「央卫」", ,东方卫视
+#EXTINF:-1 tvg-name="东方卫视" group-title="「央卫」", 东方卫视
 http://39.134.67.108/PLTV/88888888/224/3221225942/1.m3u8
-#EXTINF:-1 tvg-name="东南卫视" group-title="「央卫」", ,东南卫视
+#EXTINF:-1 tvg-name="东南卫视" group-title="「央卫」", 东南卫视
 http://39.134.67.108/PLTV/88888888/224/3221225950/1.m3u8
-#EXTINF:-1 tvg-name="西藏卫视" group-title="「央卫」", ,西藏卫视
+#EXTINF:-1 tvg-name="西藏卫视" group-title="「央卫」", 西藏卫视
 http://39.134.67.108/PLTV/88888888/224/3221225951/1.m3u8
-#EXTINF:-1 tvg-name="山东卫视" group-title="「央卫」", ,山东卫视
+#EXTINF:-1 tvg-name="山东卫视" group-title="「央卫」", 山东卫视
 http://39.134.67.108/PLTV/88888888/224/3221225952/1.m3u8
-#EXTINF:-1 tvg-name="浙江卫视" group-title="「央卫」", ,浙江卫视
+#EXTINF:-1 tvg-name="浙江卫视" group-title="「央卫」", 浙江卫视
 http://39.134.67.108/PLTV/88888888/224/3221225959/1.m3u8
-#EXTINF:-1 tvg-name="河北卫视" group-title="「央卫」", ,河北卫视
+#EXTINF:-1 tvg-name="河北卫视" group-title="「央卫」", 河北卫视
 http://39.134.67.108/PLTV/88888888/224/3221225961/1.m3u8
-#EXTINF:-1 tvg-name="重庆卫视" group-title="「央卫」", ,重庆卫视
+#EXTINF:-1 tvg-name="重庆卫视" group-title="「央卫」", 重庆卫视
 http://39.134.67.108/PLTV/88888888/224/3221225963/1.m3u8
-#EXTINF:-1 tvg-name="广东卫视" group-title="「央卫」", ,广东卫视
+#EXTINF:-1 tvg-name="广东卫视" group-title="「央卫」", 广东卫视
 http://39.134.67.108/PLTV/88888888/224/3221225966/1.m3u8
-#EXTINF:-1 tvg-name="四川卫视" group-title="「央卫」", ,四川卫视
+#EXTINF:-1 tvg-name="四川卫视" group-title="「央卫」", 四川卫视
 http://39.134.67.108/PLTV/88888888/224/3221225970/1.m3u8
-#EXTINF:-1 tvg-name="天津卫视" group-title="「央卫」", ,天津卫视
+#EXTINF:-1 tvg-name="天津卫视" group-title="「央卫」", 天津卫视
 http://39.134.67.108/PLTV/88888888/224/3221225972/1.m3u8
-#EXTINF:-1 tvg-name="贵州卫视" group-title="「央卫」", ,贵州卫视
+#EXTINF:-1 tvg-name="贵州卫视" group-title="「央卫」", 贵州卫视
 http://39.134.67.108/PLTV/88888888/224/3221225974/1.m3u8
-#EXTINF:-1 tvg-name="湖北卫视" group-title="「央卫」", ,湖北卫视
+#EXTINF:-1 tvg-name="湖北卫视" group-title="「央卫」", 湖北卫视
 http://39.134.67.108/PLTV/88888888/224/3221225975/1.m3u8
-#EXTINF:-1 tvg-name="山西卫视" group-title="「央卫」", ,山西卫视
+#EXTINF:-1 tvg-name="山西卫视" group-title="「央卫」", 山西卫视
 http://39.134.67.108/PLTV/88888888/224/3221226009/1.m3u8
-#EXTINF:-1 tvg-name="吉林卫视" group-title="「央卫」", ,吉林卫视
+#EXTINF:-1 tvg-name="吉林卫视" group-title="「央卫」", 吉林卫视
 http://39.134.67.108/PLTV/88888888/224/3221226013/1.m3u8
-#EXTINF:-1 tvg-name="海南卫视" group-title="「央卫」", ,海南卫视
+#EXTINF:-1 tvg-name="海南卫视" group-title="「央卫」", 海南卫视
 http://39.134.67.108/PLTV/88888888/224/3221226026/1.m3u8
-#EXTINF:-1 tvg-name="广西卫视" group-title="「央卫」", ,广西卫视
+#EXTINF:-1 tvg-name="广西卫视" group-title="「央卫」", 广西卫视
 http://39.134.67.108/PLTV/88888888/224/3221226024/1.m3u8
-#EXTINF:-1 tvg-name="北京卫视" group-title="「央卫」", ,北京卫视
+#EXTINF:-1 tvg-name="北京卫视" group-title="「央卫」", 北京卫视
 http://39.134.65.179/PLTV/88888888/224/3221225678/1.m3u8
-#EXTINF:-1 tvg-name="北京卫视" group-title="「央卫」", ,北京卫视
+#EXTINF:-1 tvg-name="北京卫视" group-title="「央卫」", 北京卫视
 http://39.134.65.173/PLTV/88888888/224/3221225678/1.m3u8
-#EXTINF:-1 tvg-name="山东卫视" group-title="「央卫」", ,山东卫视
+#EXTINF:-1 tvg-name="山东卫视" group-title="「央卫」", 山东卫视
 http://39.134.65.141/PLTV/88888888/224/3221225952/1.m3u8
-#EXTINF:-1 tvg-name="江苏卫视" group-title="「央卫」", ,江苏卫视
+#EXTINF:-1 tvg-name="江苏卫视" group-title="「央卫」", 江苏卫视
 http://39.134.65.175/PLTV/88888888/224/3221225503/1.m3u8
-#EXTINF:-1 tvg-name="江苏卫视" group-title="「央卫」", ,江苏卫视
+#EXTINF:-1 tvg-name="江苏卫视" group-title="「央卫」", 江苏卫视
 http://39.134.65.181/PLTV/88888888/224/3221225503/1.m3u8
-#EXTINF:-1 tvg-name="江苏卫视" group-title="「央卫」", ,江苏卫视
+#EXTINF:-1 tvg-name="江苏卫视" group-title="「央卫」", 江苏卫视
 http://39.134.65.183/PLTV/88888888/224/3221225503/1.m3u8
-#EXTINF:-1 tvg-name="江苏卫视" group-title="「央卫」", ,江苏卫视
+#EXTINF:-1 tvg-name="江苏卫视" group-title="「央卫」", 江苏卫视
 http://39.134.65.173/PLTV/88888888/224/3221225503/1.m3u8
-#EXTINF:-1 tvg-name="东方卫视" group-title="「央卫」", ,东方卫视
+#EXTINF:-1 tvg-name="东方卫视" group-title="「央卫」", 东方卫视
 http://39.134.65.179/PLTV/88888888/224/3221225672/1.m3u8
-#EXTINF:-1 tvg-name="东方卫视" group-title="「央卫」", ,东方卫视
+#EXTINF:-1 tvg-name="东方卫视" group-title="「央卫」", 东方卫视
 http://39.134.65.173/PLTV/88888888/224/3221225672/1.m3u8
-#EXTINF:-1 tvg-name="东方卫视" group-title="「央卫」", ,东方卫视
+#EXTINF:-1 tvg-name="东方卫视" group-title="「央卫」", 东方卫视
 http://39.134.65.175/PLTV/88888888/224/3221225672/1.m3u8
-#EXTINF:-1 tvg-name="浙江卫视" group-title="「央卫」", ,浙江卫视
+#EXTINF:-1 tvg-name="浙江卫视" group-title="「央卫」", 浙江卫视
 http://39.134.65.162/PLTV/88888888/224/3221225514/1.m3u8
-#EXTINF:-1 tvg-name="浙江卫视" group-title="「央卫」", ,浙江卫视
+#EXTINF:-1 tvg-name="浙江卫视" group-title="「央卫」", 浙江卫视
 http://39.134.65.175/PLTV/88888888/224/3221225514/1.m3u8
-#EXTINF:-1 tvg-name="浙江卫视" group-title="「央卫」", ,浙江卫视
+#EXTINF:-1 tvg-name="浙江卫视" group-title="「央卫」", 浙江卫视
 http://39.134.65.179/PLTV/88888888/224/3221225514/1.m3u8
-#EXTINF:-1 tvg-name="浙江卫视" group-title="「央卫」", ,浙江卫视
+#EXTINF:-1 tvg-name="浙江卫视" group-title="「央卫」", 浙江卫视
 http://39.134.65.173/PLTV/88888888/224/3221225514/1.m3u8
-#EXTINF:-1 tvg-name="湖北卫视" group-title="「央卫」", ,湖北卫视
+#EXTINF:-1 tvg-name="湖北卫视" group-title="「央卫」", 湖北卫视
 http://39.134.65.162/PLTV/88888888/224/3221225569/1.m3u8
-#EXTINF:-1 tvg-name="湖南卫视" group-title="「央卫」", ,湖南卫视
+#EXTINF:-1 tvg-name="湖南卫视" group-title="「央卫」", 湖南卫视
 http://39.134.65.181/PLTV/88888888/224/3221225506/1.m3u8
-#EXTINF:-1 tvg-name="湖南卫视" group-title="「央卫」", ,湖南卫视
+#EXTINF:-1 tvg-name="湖南卫视" group-title="「央卫」", 湖南卫视
 http://39.134.65.173/PLTV/88888888/224/3221225506/1.m3u8
-#EXTINF:-1 tvg-name="湖南卫视" group-title="「央卫」", ,湖南卫视
+#EXTINF:-1 tvg-name="湖南卫视" group-title="「央卫」", 湖南卫视
 http://39.134.65.183/PLTV/88888888/224/3221225506/1.m3u8
-#EXTINF:-1 tvg-name="湖南卫视" group-title="「央卫」", ,湖南卫视
+#EXTINF:-1 tvg-name="湖南卫视" group-title="「央卫」", 湖南卫视
 http://39.134.65.175/PLTV/88888888/224/3221225506/1.m3u8
-#EXTINF:-1 tvg-name="贵州卫视" group-title="「央卫」", ,贵州卫视
+#EXTINF:-1 tvg-name="贵州卫视" group-title="「央卫」", 贵州卫视
 http://39.134.65.149/PLTV/88888888/224/3221225974/1.m3u8
 
-#EXTINF:-1 tvg-name="黑莓电影" group-title="「央卫」", ,黑莓电影
+#EXTINF:-1 tvg-name="黑莓电影" group-title="「央卫」", 黑莓电影
 http://ottrrs.hl.chinamobile.com/PLTV/88888888/224/3221225743/index.m3u8
-#EXTINF:-1 tvg-name="黑莓动画" group-title="「央卫」", ,黑莓动画
+#EXTINF:-1 tvg-name="黑莓动画" group-title="「央卫」", 黑莓动画
 http://ottrrs.hl.chinamobile.com/PLTV/88888888/224/3221225662/index.m3u8
-#EXTINF:-1 tvg-name="纪实人文" group-title="「央卫」", ,纪实人文
+#EXTINF:-1 tvg-name="纪实人文" group-title="「央卫」", 纪实人文
 http://ottrrs.hl.chinamobile.com/PLTV/88888888/224/3221225738/index.m3u8
-#EXTINF:-1 tvg-name="超级电视剧" group-title="「央卫」", ,超级电视剧
+#EXTINF:-1 tvg-name="超级电视剧" group-title="「央卫」", 超级电视剧
 http://ottrrs.hl.chinamobile.com/PLTV/88888888/224/3221225716/index.m3u8
-#EXTINF:-1 tvg-name="超级电影" group-title="「央卫」", ,超级电影
+#EXTINF:-1 tvg-name="超级电影" group-title="「央卫」", 超级电影
 http://ottrrs.hl.chinamobile.com/PLTV/88888888/224/3221225717/index.m3u8
-#EXTINF:-1 tvg-name="金牌综艺" group-title="「央卫」", ,金牌综艺
+#EXTINF:-1 tvg-name="金牌综艺" group-title="「央卫」", 金牌综艺
 http://ottrrs.hl.chinamobile.com/PLTV/88888888/224/3221225666/index.m3u8
-#EXTINF:-1 tvg-name="爱情喜剧" group-title="「央卫」", ,爱情喜剧
+#EXTINF:-1 tvg-name="爱情喜剧" group-title="「央卫」", 爱情喜剧
 http://ottrrs.hl.chinamobile.com/PLTV/88888888/224/3221225669/index.m3u8
-#EXTINF:-1 tvg-name="精品萌宠" group-title="「央卫」", ,精品萌宠
+#EXTINF:-1 tvg-name="精品萌宠" group-title="「央卫」", 精品萌宠
 http://ottrrs.hl.chinamobile.com/PLTV/88888888/224/3221226505/index.m3u8
-#EXTINF:-1 tvg-name="卡酷少儿" group-title="「央卫」", ,卡酷少儿
+#EXTINF:-1 tvg-name="卡酷少儿" group-title="「央卫」", 卡酷少儿
 http://ottrrs.hl.chinamobile.com/PLTV/88888888/224/3221225654/index.m3u8
-#EXTINF:-1 tvg-name="金鹰卡通" group-title="「央卫」", ,金鹰卡通
+#EXTINF:-1 tvg-name="金鹰卡通" group-title="「央卫」", 金鹰卡通
 http://ottrrs.hl.chinamobile.com/PLTV/88888888/224/3221225653/index.m3u8
-#EXTINF:-1 tvg-name="优漫卡通" group-title="「央卫」", ,优漫卡通
+#EXTINF:-1 tvg-name="优漫卡通" group-title="「央卫」", 优漫卡通
 http://ottrrs.hl.chinamobile.com/PLTV/88888888/224/3221225656/index.m3u8
-#EXTINF:-1 tvg-name="哈哈炫动" group-title="「央卫」", ,哈哈炫动
+#EXTINF:-1 tvg-name="哈哈炫动" group-title="「央卫」", 哈哈炫动
 http://ottrrs.hl.chinamobile.com/PLTV/88888888/224/3221225657/index.m3u8
-#EXTINF:-1 tvg-name="超级综艺" group-title="「央卫」", ,超级综艺
+#EXTINF:-1 tvg-name="超级综艺" group-title="「央卫」", 超级综艺
 http://ottrrs.hl.chinamobile.com/PLTV/88888888/224/3221225714/index.m3u8
-#EXTINF:-1 tvg-name="潮妈辣婆" group-title="「央卫」", ,潮妈辣婆
+#EXTINF:-1 tvg-name="潮妈辣婆" group-title="「央卫」", 潮妈辣婆
 http://ottrrs.hl.chinamobile.com/PLTV/88888888/224/3221225685/index.m3u8
-#EXTINF:-1 tvg-name="东北热剧" group-title="「央卫」", ,东北热剧
+#EXTINF:-1 tvg-name="东北热剧" group-title="「央卫」", 东北热剧
 http://ottrrs.hl.chinamobile.com/PLTV/88888888/224/3221225741/index.m3u8
-#EXTINF:-1 tvg-name="动作电影" group-title="「央卫」", ,动作电影
+#EXTINF:-1 tvg-name="动作电影" group-title="「央卫」", 动作电影
 http://ottrrs.hl.chinamobile.com/PLTV/88888888/224/3221225661/index.m3u8
-#EXTINF:-1 tvg-name="古装剧场" group-title="「央卫」", ,古装剧场
+#EXTINF:-1 tvg-name="古装剧场" group-title="「央卫」", 古装剧场
 http://ottrrs.hl.chinamobile.com/PLTV/88888888/224/3221225663/index.m3u8
-#EXTINF:-1 tvg-name="海外剧场" group-title="「央卫」", ,海外剧场
+#EXTINF:-1 tvg-name="海外剧场" group-title="「央卫」", 海外剧场
 http://ottrrs.hl.chinamobile.com/PLTV/88888888/224/3221225671/index.m3u8
-#EXTINF:-1 tvg-name="欢乐剧场" group-title="「央卫」", ,欢乐剧场
+#EXTINF:-1 tvg-name="欢乐剧场" group-title="「央卫」", 欢乐剧场
 http://ottrrs.hl.chinamobile.com/PLTV/88888888/224/3221225742/index.m3u8
-#EXTINF:-1 tvg-name="家庭剧场" group-title="「央卫」", ,家庭剧场
+#EXTINF:-1 tvg-name="家庭剧场" group-title="「央卫」", 家庭剧场
 http://ottrrs.hl.chinamobile.com/PLTV/88888888/224/3221225677/index.m3u8
-#EXTINF:-1 tvg-name="惊悚悬疑" group-title="「央卫」", ,惊悚悬疑
+#EXTINF:-1 tvg-name="惊悚悬疑" group-title="「央卫」", 惊悚悬疑
 http://ottrrs.hl.chinamobile.com/PLTV/88888888/224/3221225665/index.m3u8
-#EXTINF:-1 tvg-name="精品大剧" group-title="「央卫」", ,精品大剧
+#EXTINF:-1 tvg-name="精品大剧" group-title="「央卫」", 精品大剧
 http://ottrrs.hl.chinamobile.com/PLTV/88888888/224/3221225670/index.m3u8
-#EXTINF:-1 tvg-name="精品纪录" group-title="「央卫」", ,精品纪录
+#EXTINF:-1 tvg-name="精品纪录" group-title="「央卫」", 精品纪录
 http://ottrrs.hl.chinamobile.com/PLTV/88888888/224/3221225672/index.m3u8
-#EXTINF:-1 tvg-name="军旅剧场" group-title="「央卫」", ,军旅剧场
+#EXTINF:-1 tvg-name="军旅剧场" group-title="「央卫」", 军旅剧场
 http://ottrrs.hl.chinamobile.com/PLTV/88888888/224/3221225676/index.m3u8
-#EXTINF:-1 tvg-name="军事评论" group-title="「央卫」", ,军事评论
+#EXTINF:-1 tvg-name="军事评论" group-title="「央卫」", 军事评论
 http://ottrrs.hl.chinamobile.com/PLTV/88888888/224/3221225668/index.m3u8
-#EXTINF:-1 tvg-name="明星大片" group-title="「央卫」", ,明星大片
+#EXTINF:-1 tvg-name="明星大片" group-title="「央卫」", 明星大片
 http://ottrrs.hl.chinamobile.com/PLTV/88888888/224/3221225664/index.m3u8
-#EXTINF:-1 tvg-name="农业致富" group-title="「央卫」", ,农业致富
+#EXTINF:-1 tvg-name="农业致富" group-title="「央卫」", 农业致富
 http://ottrrs.hl.chinamobile.com/PLTV/88888888/224/3221225683/index.m3u8
-#EXTINF:-1 tvg-name="武搏世界" group-title="「央卫」", ,武搏世界
+#EXTINF:-1 tvg-name="武搏世界" group-title="「央卫」", 武搏世界
 http://ottrrs.hl.chinamobile.com/PLTV/88888888/224/3221225680/index.m3u8
-#EXTINF:-1 tvg-name="炫舞未来" group-title="「央卫」", ,炫舞未来
+#EXTINF:-1 tvg-name="炫舞未来" group-title="「央卫」", 炫舞未来
 http://ottrrs.hl.chinamobile.com/PLTV/88888888/224/3221225719/index.m3u8
-#EXTINF:-1 tvg-name="怡伴健康" group-title="「央卫」", ,怡伴健康
+#EXTINF:-1 tvg-name="怡伴健康" group-title="「央卫」", 怡伴健康
 http://ottrrs.hl.chinamobile.com/PLTV/88888888/224/3221225673/index.m3u8
-#EXTINF:-1 tvg-name="中国功夫" group-title="「央卫」", ,中国功夫
+#EXTINF:-1 tvg-name="中国功夫" group-title="「央卫」", 中国功夫
 http://ottrrs.hl.chinamobile.com/PLTV/88888888/224/3221225681/index.m3u8
-#EXTINF:-1 tvg-name="纪实科教" group-title="「央卫」", ,纪实科教
+#EXTINF:-1 tvg-name="纪实科教" group-title="「央卫」", 纪实科教
 http://ottrrs.hl.chinamobile.com/PLTV/88888888/224/3221225729/index.m3u8
-#EXTINF:-1 tvg-name="卡酷少儿" group-title="「央卫」", ,卡酷少儿
+#EXTINF:-1 tvg-name="卡酷少儿" group-title="「央卫」", 卡酷少儿
 http://39.134.67.108/PLTV/88888888/224/3221225562/1.m3u8
 
 #EXTINF:-1 tvg-name="红牛运动" group-title="「体育」",红牛运动
